@@ -15,8 +15,11 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useAppState } from '../../context/AppStateContext';
+import { EN_CANDLE_COLORS } from '../../data/enContent';
 import { ALTAR_HERO_IMAGE } from '../../data/localWallpapers';
 import { CANDLE_COLORS } from '../../data/seedContent';
+import { isEn } from '../../i18n';
+import { T } from '../../i18n/translations';
 import {
   isDailyReminderEnabled,
   setDailyPrayerReminder,
@@ -46,7 +49,8 @@ export default function AltarScreen() {
     isDailyReminderEnabled().then(setNotifEnabled);
   }, []);
 
-  const activeCandle = CANDLE_COLORS.find((c) => c.id === candle.colorId);
+  const candleList = isEn ? EN_CANDLE_COLORS : CANDLE_COLORS;
+  const activeCandle = candleList.find((c) => c.id === candle.colorId);
 
   const handleShare = async () => {
     try {
@@ -68,10 +72,7 @@ export default function AltarScreen() {
     const result = await setDailyPrayerReminder(value);
     setNotifEnabled(result);
     if (value && !result) {
-      Alert.alert(
-        'Permiso requerido',
-        'Activa las notificaciones para recibir tu frase diaria a las 8:30 AM.'
-      );
+      Alert.alert(T.home.permTitle, T.home.permBody);
     }
   };
 
@@ -83,9 +84,11 @@ export default function AltarScreen() {
       >
         {/* Header */}
         <View style={styles.header}>
-          <View>
-            <Text style={styles.kicker}>SANTUARIO DIARIO</Text>
-            <Text style={styles.headerTitle}>Altar de la Niña Blanca</Text>
+          <View style={{ flex: 1 }}>
+            <Text style={styles.kicker}>{T.home.kicker}</Text>
+            <Text style={styles.headerTitle} numberOfLines={1}>
+              {T.home.title}
+            </Text>
           </View>
           {!isAdFree ? (
             <TouchableOpacity
@@ -94,12 +97,12 @@ export default function AltarScreen() {
               activeOpacity={0.85}
             >
               <Ionicons name="star" size={13} color="#120E08" />
-              <Text style={styles.proPillText}>Sin anuncios</Text>
+              <Text style={styles.proPillText}>{T.home.noAds}</Text>
             </TouchableOpacity>
           ) : (
             <View style={styles.proActivePill}>
               <Ionicons name="checkmark-circle" size={14} color="#D4AF37" />
-              <Text style={styles.proActiveText}>Altar Pro</Text>
+              <Text style={styles.proActiveText}>{T.home.pro}</Text>
             </View>
           )}
         </View>
@@ -111,9 +114,7 @@ export default function AltarScreen() {
             colors={['transparent', 'rgba(11, 9, 16, 0.92)']}
             style={styles.bannerGradient}
           >
-            <Text style={styles.bannerCaption}>
-              Tu espacio diario de fe, calma y protección
-            </Text>
+            <Text style={styles.bannerCaption}>{T.home.bannerCaption}</Text>
           </LinearGradient>
         </View>
 
@@ -125,7 +126,7 @@ export default function AltarScreen() {
           <View style={styles.heroTopRow}>
             <View style={styles.tag}>
               <Ionicons name="sparkles" size={12} color="#D4AF37" />
-              <Text style={styles.tagText}>FRASE DEL DÍA</Text>
+              <Text style={styles.tagText}>{T.home.dailyPhraseTag}</Text>
             </View>
             <TouchableOpacity onPress={handleRefresh} disabled={refreshing}>
               <Ionicons
@@ -141,7 +142,7 @@ export default function AltarScreen() {
 
           <View style={styles.divider} />
 
-          <Text style={styles.sectionLabel}>ORACIÓN PARA HOY</Text>
+          <Text style={styles.sectionLabel}>{T.home.prayerForToday}</Text>
           <Text style={styles.prayerText}>{dailyPhrase.prayer}</Text>
 
           <View style={styles.reflectionBox}>
@@ -155,7 +156,7 @@ export default function AltarScreen() {
             activeOpacity={0.85}
           >
             <Ionicons name="share-social-outline" size={18} color="#120E08" />
-            <Text style={styles.shareBtnText}>Compartir oración</Text>
+            <Text style={styles.shareBtnText}>{T.home.sharePrayer}</Text>
           </TouchableOpacity>
         </LinearGradient>
 
@@ -183,12 +184,12 @@ export default function AltarScreen() {
           </View>
           <View style={styles.statusBody}>
             <Text style={styles.statusTitle}>
-              {activeCandle ? activeCandle.name : 'Tu altar no tiene veladora encendida'}
+              {activeCandle ? activeCandle.name : T.home.noCandle}
             </Text>
             <Text style={styles.statusSub}>
               {activeCandle
-                ? `Encendida · Restan ${formatRemaining(candleRemainingMs)}`
-                : 'Toca para elegir un color y encender por 24 horas'}
+                ? T.home.litRemaining(formatRemaining(candleRemainingMs))
+                : T.home.tapCandle}
             </Text>
           </View>
           <Ionicons name="chevron-forward" size={20} color="#7E768E" />
@@ -210,12 +211,12 @@ export default function AltarScreen() {
           </View>
           <View style={styles.statusBody}>
             <Text style={styles.statusTitle}>
-              {todayReading ? todayReading.title : 'Lectura de Suerte del Día'}
+              {todayReading ? todayReading.title : T.home.dailyLuckTitle}
             </Text>
             <Text style={styles.statusSub}>
               {todayReading
-                ? `Números de hoy: ${todayReading.luckyNumbers}`
-                : 'Descubre tu señal, consejo y números para hoy'}
+                ? `${T.home.luckyNumbersPrefix}${todayReading.luckyNumbers}`
+                : T.home.discoverLuck}
             </Text>
           </View>
           <Ionicons name="chevron-forward" size={20} color="#7E768E" />
@@ -226,11 +227,8 @@ export default function AltarScreen() {
           <View style={styles.notifLeft}>
             <Ionicons name="notifications-outline" size={22} color="#D4AF37" />
             <View style={{ flex: 1 }}>
-              <Text style={styles.statusTitle}>Recordatorio diario (8:30 AM)</Text>
-              <Text style={styles.statusSub}>
-                Recibe aviso de tu frase del día y cuando tu veladora esté por
-                consumirse.
-              </Text>
+              <Text style={styles.statusTitle}>{T.home.reminderTitle}</Text>
+              <Text style={styles.statusSub}>{T.home.reminderSub}</Text>
             </View>
           </View>
           <Switch

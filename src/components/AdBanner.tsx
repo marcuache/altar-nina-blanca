@@ -2,6 +2,7 @@ import { Ionicons } from '@expo/vector-icons';
 import React, { useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { useAppState } from '../context/AppStateContext';
+import { T } from '../i18n/translations';
 import { getAdsModule, getBannerUnitId } from '../services/adsService';
 
 export function AdBanner() {
@@ -28,7 +29,7 @@ export function AdBanner() {
           onPress={() => setPaywallVisible(true)}
           activeOpacity={0.85}
         >
-          <Text style={styles.removeBtnText}>Quitar $2.99</Text>
+          <Text style={styles.removeBtnText}>{T.banner.removeBtn}</Text>
         </TouchableOpacity>
       </View>
     );
@@ -38,10 +39,10 @@ export function AdBanner() {
     <View style={styles.container}>
       <View style={styles.left}>
         <View style={styles.badge}>
-          <Text style={styles.badgeText}>ANUNCIO</Text>
+          <Text style={styles.badgeText}>{T.banner.adTag}</Text>
         </View>
         <Text style={styles.text} numberOfLines={1}>
-          AdMob conectado (activo en APK/Play)
+          {T.banner.fallbackText}
         </Text>
       </View>
       <TouchableOpacity
@@ -50,7 +51,7 @@ export function AdBanner() {
         activeOpacity={0.8}
       >
         <Ionicons name="sparkles" size={12} color="#120E08" />
-        <Text style={styles.removeBtnText}>Quitar $2.99</Text>
+        <Text style={styles.removeBtnText}>{T.banner.removeBtn}</Text>
       </TouchableOpacity>
     </View>
   );
@@ -74,7 +75,7 @@ const styles = StyleSheet.create({
     borderRadius: 999,
   },
   container: {
-    height: 54,
+    height: 52,
     backgroundColor: '#16141C',
     borderTopWidth: 1,
     borderTopColor: '#2A2533',

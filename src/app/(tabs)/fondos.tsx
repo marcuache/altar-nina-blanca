@@ -17,10 +17,20 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useAppState } from '../../context/AppStateContext';
 import { LOCAL_WALLPAPER_IMAGES } from '../../data/localWallpapers';
+import { isEn } from '../../i18n';
+import { T } from '../../i18n/translations';
 import { showRewardedAd } from '../../services/adsService';
 import { WallpaperItem } from '../../types/content';
 
 const CATEGORIES = ['Todos', 'Protección', 'Abundancia', 'Amor', 'Altar'] as const;
+
+const EN_WALLPAPER_CATS: Record<(typeof CATEGORIES)[number], string> = {
+  Todos: 'All',
+  Protección: 'Protection',
+  Abundancia: 'Abundance',
+  Amor: 'Love',
+  Altar: 'Altar',
+};
 
 async function resolveLocalFileUri(item: WallpaperItem): Promise<string | null> {
   const localAsset = LOCAL_WALLPAPER_IMAGES[item.id];
@@ -69,10 +79,7 @@ export default function FondosScreen() {
       }
 
       await MediaLibrary.saveToLibraryAsync(fileUri);
-      Alert.alert(
-        '¡Guardado en tu galería!',
-        `"${item.title}" ya está en tu galería para usarlo como fondo de pantalla.`
-      );
+      Alert.alert(T.wallpapers.savedTitle, T.wallpapers.savedBody(item.title));
     } catch {
       Alert.alert('Error', 'No se pudo guardar la imagen en este momento.');
     } finally {
@@ -134,8 +141,8 @@ export default function FondosScreen() {
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>
       <View style={styles.header}>
-        <Text style={styles.kicker}>GALERÍA DEVOCIONAL</Text>
-        <Text style={styles.title}>Fondos de Pantalla</Text>
+        <Text style={styles.kicker}>{T.wallpapers.kicker}</Text>
+        <Text style={styles.title}>{T.wallpapers.title}</Text>
       </View>
 
       <View style={styles.catContainer}>
@@ -153,7 +160,7 @@ export default function FondosScreen() {
                 onPress={() => setCategory(item)}
               >
                 <Text style={[styles.catText, active && styles.catTextActive]}>
-                  {item}
+                  {isEn ? EN_WALLPAPER_CATS[item] : item}
                 </Text>
               </TouchableOpacity>
             );
@@ -250,10 +257,10 @@ export default function FondosScreen() {
                 <Ionicons name="download-outline" size={18} color="#120E08" />
                 <Text style={styles.downloadBtnText}>
                   {busy
-                    ? 'Guardando...'
+                    ? T.wallpapers.saving
                     : isAdFree
-                    ? 'Guardar en galería'
-                    : 'Guardar en galería (Anuncio)'}
+                    ? T.wallpapers.saveAdFree
+                    : T.wallpapers.saveAd}
                 </Text>
               </TouchableOpacity>
 
@@ -267,14 +274,14 @@ export default function FondosScreen() {
                   size={17}
                   color="#D4AF37"
                 />
-                <Text style={styles.shareBtnText}>Compartir imagen</Text>
+                <Text style={styles.shareBtnText}>{T.wallpapers.share}</Text>
               </TouchableOpacity>
 
               <TouchableOpacity
                 style={styles.closeModalBtn}
                 onPress={() => setSelected(null)}
               >
-                <Text style={styles.closeModalText}>Cerrar</Text>
+                <Text style={styles.closeModalText}>{T.wallpapers.close}</Text>
               </TouchableOpacity>
             </View>
           </View>

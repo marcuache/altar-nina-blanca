@@ -1,5 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { EN_PAYLOAD } from '../data/enContent';
 import { SEED_PAYLOAD } from '../data/seedContent';
+import { isEn } from '../i18n';
 import { DailyPhrase, FortuneReading, RemoteContentPayload } from '../types/content';
 
 const CACHE_KEY = '@nina_blanca_remote_content_v1';
@@ -10,6 +12,10 @@ export const REMOTE_CONTENT_URL =
   'https://raw.githubusercontent.com/marcuache/altar-nina-blanca/main/content/contenido.json';
 
 export async function loadContent(): Promise<RemoteContentPayload> {
+  if (isEn) {
+    return EN_PAYLOAD;
+  }
+
   let base = SEED_PAYLOAD;
 
   try {

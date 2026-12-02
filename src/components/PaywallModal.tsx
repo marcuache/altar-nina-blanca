@@ -9,6 +9,7 @@ import {
   View,
 } from 'react-native';
 import { useAppState } from '../context/AppStateContext';
+import { T } from '../i18n/translations';
 
 export function PaywallModal() {
   const {
@@ -72,17 +73,14 @@ export function PaywallModal() {
             <Ionicons name="flame" size={32} color="#D4AF37" />
           </View>
 
-          <Text style={styles.title}>Altar Sin Anuncios</Text>
-          <Text style={styles.subtitle}>
-            Pago único de por vida. Tu aporte se destina directamente a mejorar la
-            aplicación, sumar nuevos fondos HD y mantener el altar activo.
-          </Text>
+          <Text style={styles.title}>{T.paywall.title}</Text>
+          <Text style={styles.subtitle}>{T.paywall.subtitle}</Text>
 
           <View style={styles.benefits}>
-            <BenefitRow text="Cero anuncios en toda la aplicación para siempre" />
-            <BenefitRow text="Lecturas de suerte ilimitadas cada día" />
-            <BenefitRow text="Descarga directa de todos los fondos HD" />
-            <BenefitRow text="Apoyas mejoras continuas y nuevas funciones de la app" />
+            <BenefitRow text={T.paywall.b1} />
+            <BenefitRow text={T.paywall.b2} />
+            <BenefitRow text={T.paywall.b3} />
+            <BenefitRow text={T.paywall.b4} />
           </View>
 
           <TouchableOpacity
@@ -92,7 +90,7 @@ export function PaywallModal() {
             activeOpacity={0.85}
           >
             <Text style={styles.buyBtnText}>
-              {processing ? 'Procesando...' : 'Quitar anuncios de por vida · $2.99 USD'}
+              {processing ? T.paywall.processing : T.paywall.buyBtn}
             </Text>
           </TouchableOpacity>
 
@@ -101,7 +99,7 @@ export function PaywallModal() {
             onPress={handleRestore}
             disabled={processing}
           >
-            <Text style={styles.restoreText}>Restaurar compra anterior</Text>
+            <Text style={styles.restoreText}>{T.paywall.restore}</Text>
           </TouchableOpacity>
         </View>
       </View>

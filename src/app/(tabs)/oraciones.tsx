@@ -10,18 +10,32 @@ import {
   View,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { EN_PRAYERS, EN_SYMBOLS } from '../../data/enContent';
 import {
   PRAYER_CATEGORIES,
   PRAYERS,
   PrayerCategory,
   SYMBOLS_GUIDE,
 } from '../../data/prayersAndSymbols';
+import { isEn } from '../../i18n';
+import { T } from '../../i18n/translations';
+
+const EN_CATEGORY_LABELS: Record<PrayerCategory, string> = {
+  Protección: 'Protection',
+  'Dinero y Trabajo': 'Money & Work',
+  Salud: 'Health',
+  Amor: 'Love',
+  'Casos Difíciles': 'Hard Cases',
+  Agradecimiento: 'Gratitude',
+};
 
 export default function OracionesScreen() {
   const [section, setSection] = useState<'oraciones' | 'simbologia'>('oraciones');
   const [category, setCategory] = useState<PrayerCategory>('Protección');
 
-  const filteredPrayers = PRAYERS.filter((p) => p.category === category);
+  const prayerSource = isEn ? EN_PRAYERS : PRAYERS;
+  const symbolSource = isEn ? EN_SYMBOLS : SYMBOLS_GUIDE;
+  const filteredPrayers = prayerSource.filter((p) => p.category === category);
 
   const handleSharePrayer = async (title: string, text: string) => {
     try {
@@ -36,8 +50,8 @@ export default function OracionesScreen() {
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>
       <View style={styles.header}>
-        <Text style={styles.kicker}>GUÍA ESPIRITUAL</Text>
-        <Text style={styles.title}>Oraciones y Altar</Text>
+        <Text style={styles.kicker}>{T.prayers.kicker}</Text>
+        <Text style={styles.title}>{T.prayers.title}</Text>
 
         {/* Sub-tabs */}
         <View style={styles.segment}>
@@ -54,7 +68,7 @@ export default function OracionesScreen() {
                 section === 'oraciones' && styles.segmentTextActive,
               ]}
             >
-              Oraciones
+              {T.prayers.tabPrayers}
             </Text>
           </TouchableOpacity>
           <TouchableOpacity
@@ -70,7 +84,7 @@ export default function OracionesScreen() {
                 section === 'simbologia' && styles.segmentTextActive,
               ]}
             >
-              Simbología y Ofrendas
+              {T.prayers.tabSymbols}
             </Text>
           </TouchableOpacity>
         </View>
@@ -95,7 +109,7 @@ export default function OracionesScreen() {
                     <Text
                       style={[styles.catText, active && styles.catTextActive]}
                     >
-                      {item}
+                      {isEn ? EN_CATEGORY_LABELS[item] : item}
                     </Text>
                   </TouchableOpacity>
                 );
@@ -132,7 +146,7 @@ export default function OracionesScreen() {
           contentContainerStyle={styles.listScroll}
           showsVerticalScrollIndicator={false}
         >
-          {SYMBOLS_GUIDE.map((sym) => (
+          {symbolSource.map((sym) => (
             <View key={sym.id} style={styles.card}>
               <View style={styles.symHeader}>
                 <Text style={styles.symEmoji}>{sym.emoji}</Text>

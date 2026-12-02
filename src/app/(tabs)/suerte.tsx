@@ -11,7 +11,10 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useAppState } from '../../context/AppStateContext';
+import { EN_CANDLE_COLORS } from '../../data/enContent';
 import { CANDLE_COLORS } from '../../data/seedContent';
+import { isEn } from '../../i18n';
+import { T } from '../../i18n/translations';
 import { showRewardedAd } from '../../services/adsService';
 
 export default function SuerteScreen() {
@@ -24,8 +27,9 @@ export default function SuerteScreen() {
   } = useAppState();
   const [drawing, setDrawing] = useState(false);
 
+  const candleList = isEn ? EN_CANDLE_COLORS : CANDLE_COLORS;
   const recommendedCandle = todayReading
-    ? CANDLE_COLORS.find((c) => c.id === todayReading.recommendedCandle)
+    ? candleList.find((c) => c.id === todayReading.recommendedCandle)
     : null;
 
   const handleFirstDraw = async () => {
@@ -53,32 +57,17 @@ export default function SuerteScreen() {
     setDrawing(false);
 
     if (adResult === 'dismissed') {
-      Alert.alert(
-        'Anuncio incompleto',
-        'Mira el video completo para desbloquear una nueva lectura.'
-      );
+      Alert.alert(T.luck.adIncompleteTitle, T.luck.adIncompleteBody);
       return;
     }
 
-    Alert.alert(
-      'Nueva lectura de suerte',
-      'El anuncio no está disponible en este momento (o estás en Expo Go). Puedes simularlo o quitar anuncios de por vida.',
-      [
-        { text: 'Cancelar', style: 'cancel' },
-        {
-          text: 'Quitar anuncios ($2.99)',
-          onPress: () => setPaywallVisible(true),
-        },
-        {
-          text: 'Desbloquear (Modo prueba)',
-          onPress: async () => {
-            setDrawing(true);
-            await drawFortuneReading(true);
-            setDrawing(false);
-          },
-        },
-      ]
-    );
+    Alert.alert(T.luck.adUnavailableTitle, T.luck.adUnavailableBody, [
+      { text: T.wallpapers.close, style: 'cancel' },
+      {
+        text: T.banner.removeBtn,
+        onPress: () => setPaywallVisible(true),
+      },
+    ]);
   };
 
   return (
@@ -87,12 +76,9 @@ export default function SuerteScreen() {
         contentContainerStyle={styles.scroll}
         showsVerticalScrollIndicator={false}
       >
-        <Text style={styles.kicker}>ORÁCULO DIARIO</Text>
-        <Text style={styles.title}>Lectura de Suerte</Text>
-        <Text style={styles.subtitle}>
-          Tómate un respiro, piensa en tu pregunta y descubre la señal que te
-          acompaña hoy.
-        </Text>
+        <Text style={styles.kicker}>{T.luck.kicker}</Text>
+        <Text style={styles.title}>{T.luck.title}</Text>
+        <Text style={styles.subtitle}>{T.luck.subtitle}</Text>
 
         {!todayReading ? (
           <LinearGradient
@@ -102,11 +88,8 @@ export default function SuerteScreen() {
             <View style={styles.closedIcon}>
               <Ionicons name="compass" size={44} color="#D4AF37" />
             </View>
-            <Text style={styles.closedTitle}>Tu carta de hoy está lista</Text>
-            <Text style={styles.closedSub}>
-              Incluye mensaje del día, consejo práctico, números de la suerte y
-              veladora recomendada.
-            </Text>
+            <Text style={styles.closedTitle}>{T.luck.readyTitle}</Text>
+            <Text style={styles.closedSub}>{T.luck.readySub}</Text>
             <TouchableOpacity
               style={styles.drawBtn}
               onPress={handleFirstDraw}
@@ -115,7 +98,7 @@ export default function SuerteScreen() {
             >
               <Ionicons name="sparkles" size={18} color="#120E08" />
               <Text style={styles.drawBtnText}>
-                {drawing ? 'Consultando...' : 'Revelar mi suerte de hoy'}
+                {drawing ? T.luck.consulting : T.luck.revealBtn}
               </Text>
             </TouchableOpacity>
           </LinearGradient>
@@ -129,20 +112,20 @@ export default function SuerteScreen() {
             <Text style={styles.readingMsg}>{todayReading.message}</Text>
 
             <View style={styles.box}>
-              <Text style={styles.boxLabel}>CONSEJO PARA HOY</Text>
+              <Text style={styles.boxLabel}>{T.luck.adviceLabel}</Text>
               <Text style={styles.boxText}>{todayReading.advice}</Text>
             </View>
 
             <View style={styles.metaRow}>
               <View style={[styles.metaBox, { flex: 1 }]}>
-                <Text style={styles.boxLabel}>NÚMEROS DE SUERTE</Text>
+                <Text style={styles.boxLabel}>{T.luck.numbersLabel}</Text>
                 <Text style={styles.numbersText}>
                   {todayReading.luckyNumbers}
                 </Text>
               </View>
               {recommendedCandle ? (
                 <View style={[styles.metaBox, { flex: 1 }]}>
-                  <Text style={styles.boxLabel}>VELADORA SUGERIDA</Text>
+                  <Text style={styles.boxLabel}>{T.luck.candleLabel}</Text>
                   <View style={styles.candleRow}>
                     <View
                       style={[
@@ -151,7 +134,9 @@ export default function SuerteScreen() {
                       ]}
                     />
                     <Text style={styles.candleText}>
-                      {recommendedCandle.name.replace('Veladora ', '')}
+                      {isEn
+                        ? recommendedCandle.name.replace(' Candle', '')
+                        : recommendedCandle.name.replace('Veladora ', '')}
                     </Text>
                   </View>
                 </View>
@@ -170,15 +155,11 @@ export default function SuerteScreen() {
                 color="#D4AF37"
               />
               <Text style={styles.extraBtnText}>
-                {isAdFree
-                  ? 'Sacar otra lectura'
-                  : 'Otra lectura (Anuncio recompensado)'}
+                {isAdFree ? T.luck.anotherFree : T.luck.anotherAd}
               </Text>
             </TouchableOpacity>
 
-            <Text style={styles.counterText}>
-              Lecturas realizadas hoy: {drawsToday}
-            </Text>
+            <Text style={styles.counterText}>{T.luck.counter(drawsToday)}</Text>
           </LinearGradient>
         )}
       </ScrollView>

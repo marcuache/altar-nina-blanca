@@ -12,7 +12,10 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useAppState } from '../../context/AppStateContext';
+import { EN_CANDLE_COLORS } from '../../data/enContent';
 import { CANDLE_COLORS } from '../../data/seedContent';
+import { isEn } from '../../i18n';
+import { T } from '../../i18n/translations';
 import { CandleColorId } from '../../types/content';
 import { syncVeladoraWidget } from '../../widgets/updateWidget';
 
@@ -20,7 +23,7 @@ function formatTimer(ms: number): string {
   const totalMinutes = Math.floor(ms / 60000);
   const hours = Math.floor(totalMinutes / 60);
   const mins = totalMinutes % 60;
-  return `${hours} h ${mins.toString().padStart(2, '0')} min restantes`;
+  return `${hours} h ${mins.toString().padStart(2, '0')} min ${T.candle.remainingSuffix}`;
 }
 
 export default function VeladoraScreen() {
@@ -31,10 +34,11 @@ export default function VeladoraScreen() {
   const [intention, setIntention] = useState(candle.intention ?? '');
   const pulse = useRef(new Animated.Value(1)).current;
 
+  const candleList = isEn ? EN_CANDLE_COLORS : CANDLE_COLORS;
   const isLit = Boolean(candle.colorId && candleRemainingMs > 0);
   const displayColor =
-    CANDLE_COLORS.find((c) => c.id === (isLit ? candle.colorId : selectedId)) ??
-    CANDLE_COLORS[0];
+    candleList.find((c) => c.id === (isLit ? candle.colorId : selectedId)) ??
+    candleList[0];
 
   useEffect(() => {
     if (!isLit) {
@@ -69,8 +73,8 @@ export default function VeladoraScreen() {
         contentContainerStyle={styles.scroll}
         showsVerticalScrollIndicator={false}
       >
-        <Text style={styles.kicker}>DEVOCIÓN DE 24 HORAS</Text>
-        <Text style={styles.title}>Veladora Virtual</Text>
+        <Text style={styles.kicker}>{T.candle.kicker}</Text>
+        <Text style={styles.title}>{T.candle.title}</Text>
 
         {/* Altar visual de la vela */}
         <View style={styles.altarBox}>
@@ -119,13 +123,13 @@ export default function VeladoraScreen() {
         </View>
 
         {/* Selector de 7 colores */}
-        <Text style={styles.sectionLabel}>ELIGE EL COLOR DE TU VELADORA</Text>
+        <Text style={styles.sectionLabel}>{T.candle.chooseColor}</Text>
         <ScrollView
           horizontal
           showsHorizontalScrollIndicator={false}
           contentContainerStyle={styles.colorRow}
         >
-          {CANDLE_COLORS.map((item) => {
+          {candleList.map((item) => {
             const active = (isLit ? candle.colorId : selectedId) === item.id;
             return (
               <TouchableOpacity
@@ -146,7 +150,9 @@ export default function VeladoraScreen() {
                     active && styles.colorChipTextActive,
                   ]}
                 >
-                  {item.id.charAt(0).toUpperCase() + item.id.slice(1)}
+                  {isEn
+                    ? item.name.replace(' Candle', '')
+                    : item.id.charAt(0).toUpperCase() + item.id.slice(1)}
                 </Text>
               </TouchableOpacity>
             );
@@ -155,10 +161,10 @@ export default function VeladoraScreen() {
 
         {/* Oración y propósito del color */}
         <View style={styles.infoCard}>
-          <Text style={styles.infoTitle}>Propósito</Text>
+          <Text style={styles.infoTitle}>{T.candle.purpose}</Text>
           <Text style={styles.infoBody}>{displayColor.purpose}</Text>
           <Text style={[styles.infoTitle, { marginTop: 12 }]}>
-            Oración sugerida
+            {T.candle.suggestedPrayer}
           </Text>
           <Text style={styles.infoPrayer}>“{displayColor.prayer}”</Text>
         </View>
@@ -167,7 +173,7 @@ export default function VeladoraScreen() {
         {!isLit ? (
           <TextInput
             style={styles.input}
-            placeholder="Escribe tu petición o agradecimiento (opcional)..."
+            placeholder={T.candle.placeholder}
             placeholderTextColor="#6E6680"
             value={intention}
             onChangeText={setIntention}
@@ -176,7 +182,7 @@ export default function VeladoraScreen() {
           />
         ) : candle.intention ? (
           <View style={styles.intentionBox}>
-            <Text style={styles.sectionLabel}>TU PETICIÓN ACTIVA</Text>
+            <Text style={styles.sectionLabel}>{T.candle.activePetition}</Text>
             <Text style={styles.intentionText}>{candle.intention}</Text>
           </View>
         ) : null}
@@ -189,7 +195,7 @@ export default function VeladoraScreen() {
             activeOpacity={0.85}
           >
             <Ionicons name="flame" size={18} color="#120E08" />
-            <Text style={styles.primaryBtnText}>Encender por 24 horas</Text>
+            <Text style={styles.primaryBtnText}>{T.candle.lightBtn}</Text>
           </TouchableOpacity>
         ) : (
           <TouchableOpacity
@@ -197,9 +203,7 @@ export default function VeladoraScreen() {
             onPress={extinguishCandle}
             activeOpacity={0.85}
           >
-            <Text style={styles.secondaryBtnText}>
-              Apagar y cambiar veladora
-            </Text>
+            <Text style={styles.secondaryBtnText}>{T.candle.extinguishBtn}</Text>
           </TouchableOpacity>
         )}
 
@@ -210,28 +214,20 @@ export default function VeladoraScreen() {
               <Ionicons name="apps-outline" size={20} color="#D4AF37" />
             </View>
             <View style={{ flex: 1 }}>
-              <Text style={styles.widgetTitle}>
-                Widget para tu pantalla de inicio
-              </Text>
-              <Text style={styles.widgetSub}>
-                Mira tu veladora encendida y cuánto tiempo le queda sin abrir la
-                app.
-              </Text>
+              <Text style={styles.widgetTitle}>{T.candle.widgetTitle}</Text>
+              <Text style={styles.widgetSub}>{T.candle.widgetSub}</Text>
             </View>
           </View>
           <TouchableOpacity
             style={styles.widgetBtn}
             onPress={async () => {
               await syncVeladoraWidget();
-              Alert.alert(
-                'Cómo agregar el Widget en Android',
-                '1. Ve a la pantalla de inicio de tu celular y mantén presionado un espacio vacío.\n2. Toca en "Widgets".\n3. Busca "Altar de la Niña Blanca" y arrastra "Veladora — Niña Blanca" a tu pantalla.\n\nNota: Disponible al instalar la versión compilada (.apk / Google Play), no en Expo Go.'
-              );
+              Alert.alert(T.candle.widgetAlertTitle, T.candle.widgetAlertBody);
             }}
             activeOpacity={0.85}
           >
             <Ionicons name="add-circle-outline" size={17} color="#D4AF37" />
-            <Text style={styles.widgetBtnText}>Agregar widget a mi inicio</Text>
+            <Text style={styles.widgetBtnText}>{T.candle.widgetBtn}</Text>
           </TouchableOpacity>
         </View>
       </ScrollView>
