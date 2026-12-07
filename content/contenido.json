@@ -1,7 +1,56 @@
 {
-  "version": 1,
-  "updatedAt": "2026-11-25T00:00:00Z",
+  "version": 2,
+  "updatedAt": "2026-12-07T21:10:05.698Z",
   "phrases": [
+    {
+      "id": "p-1796677805698-0",
+      "title": "Manto de Paz",
+      "phrase": "Bajo la serenidad de tu presencia hallo calma en medio de cualquier tormenta.",
+      "prayer": "Señora protectora, envuelve mi hogar en tu sosiego y guía mis pasos con rectitud. Que la armonía florezca en cada rincón de mi jornada.",
+      "reflection": "Tómate cinco minutos de silencio consciente antes de reaccionar ante una situación tensa."
+    },
+    {
+      "id": "p-1796677805698-1",
+      "title": "Claridad en el Sendero",
+      "phrase": "La noche más densa no apaga la luz que guía a un corazón sincero y constante.",
+      "prayer": "Niña Blanca, disipa las dudas de mi mente y aleja la confusión de mis pensamientos. Dame la templanza para discernir lo correcto en cada decisión.",
+      "reflection": "Escribe tus prioridades matutinas y concéntrate en avanzar un paso firme a la vez."
+    },
+    {
+      "id": "p-1796677805698-2",
+      "title": "Fuerza Interior",
+      "phrase": "No existe obstáculo insuperable cuando la fe y la disciplina caminan de la mano.",
+      "prayer": "Madrecita, infunde valor en mi espíritu para sostener mis metas con honestidad. Que tu sabiduría inspire mis actos y mi trato hacia el prójimo.",
+      "reflection": "Reconoce un esfuerzo personal reciente y úsalo como motivación para afrontar los retos de hoy."
+    },
+    {
+      "id": "p-1796677805698-3",
+      "title": "Cosecha Justa",
+      "phrase": "Lo que siembras con dedicación y honradez, a su debido tiempo ofrecerá fruto noble.",
+      "prayer": "Señora de la Balanza, acompaña mi labor diaria y enséñame a ser justo y generoso. Que mi sustento sea digno, limpio y compartido en paz.",
+      "reflection": "Realiza un acto desinteresado de apoyo a un compañero o familiar sin esperar reconocimiento."
+    },
+    {
+      "id": "p-1796677805698-4",
+      "title": "Escudo Protector",
+      "phrase": "La verdadera protección comienza cuando cultivas la prudencia y la calma interior.",
+      "prayer": "Santísima guardiana, cuida mi andar de tropiezos y mantén mi pensamiento sereno. Haz de mi vida un espacio donde solo habiten la gratitud y el respeto.",
+      "reflection": "Cuida tus palabras al expresarte sobre los demás; la discreción es tu mayor fortaleza hoy."
+    },
+    {
+      "id": "p-1796677805698-5",
+      "title": "Renovación del Alma",
+      "phrase": "Cada ciclo que se cierra abre una puerta hacia un aprendizaje más elevado.",
+      "prayer": "Niña bondadosa, ayúdame a soltar el resentimiento y a recibir el presente con entendimiento. Que la esperanza renueve mis fuerzas para seguir creciendo.",
+      "reflection": "Ordena tu espacio personal para permitir que una atmósfera de claridad acompañe tus actividades."
+    },
+    {
+      "id": "p-1796677805698-6",
+      "title": "Gratitud Sincera",
+      "phrase": "El espíritu agradecido halla bendiciones en las lecciones cotidianas de la vida.",
+      "prayer": "Doy gracias por el don de la vida, por la salud y por tu compañía silenciosa y fiel. Permíteme ser siempre humilde ante el camino y leal a mis principios.",
+      "reflection": "Agradece internamente a tres personas que hayan aportado algo positivo a tu crecimiento."
+    },
     {
       "id": "p-1",
       "title": "Camino firme y corazón tranquilo",
@@ -18,6 +67,42 @@
     }
   ],
   "readings": [
+    {
+      "id": "r-1796677805698-0",
+      "symbol": "⚖️",
+      "title": "La Balanza de la Equidad",
+      "message": "Las resoluciones tomadas con objetividad y serenidad traerán equilibrio duradero a tu entorno personal y laboral.",
+      "advice": "Analiza las dos caras de la moneda antes de emitir un juicio definitivo el día de hoy.",
+      "luckyNumbers": "07 · 21 · 49",
+      "recommendedCandle": "blanca"
+    },
+    {
+      "id": "r-1796677805698-1",
+      "symbol": "🦉",
+      "title": "La Mirada del Búho",
+      "message": "La intuición y la prudencia te revelarán respuestas que las prisas cotidianas suelen ocultar a simple vista.",
+      "advice": "Dedica un tiempo a la introspección antes de firmar acuerdos o iniciar conversaciones clave.",
+      "luckyNumbers": "13 · 33 · 58",
+      "recommendedCandle": "morada"
+    },
+    {
+      "id": "r-1796677805698-2",
+      "symbol": "⏳",
+      "title": "El Flujo del Tiempo",
+      "message": "Cada proyecto requiere un periodo natural de maduración; la perseverancia supera con éxito a la ansiedad.",
+      "advice": "Confía en tu ritmo y no te apresures por compararte con los procesos de otras personas.",
+      "luckyNumbers": "04 · 19 · 42",
+      "recommendedCandle": "dorada"
+    },
+    {
+      "id": "r-1796677805698-3",
+      "symbol": "🌹",
+      "title": "La Rosa de la Serenidad",
+      "message": "Cultivar relaciones basadas en la honestidad y el respeto mutuo permitirá resolver diferencias con ligereza.",
+      "advice": "Expresa tus opiniones con asertividad y gentileza para mantener la armonía en tus círculos cercanos.",
+      "luckyNumbers": "11 · 26 · 60",
+      "recommendedCandle": "azul"
+    },
     {
       "id": "r-1",
       "symbol": "⚖️",
@@ -42,14 +127,22 @@
       "id": "w-1",
       "title": "Manto de Oro",
       "category": "Abundancia",
-      "gradientColors": ["#140F07", "#3D2B0D", "#0B0906"],
+      "gradientColors": [
+        "#140F07",
+        "#3D2B0D",
+        "#0B0906"
+      ],
       "accentColor": "#D4AF37"
     },
     {
       "id": "w-2",
       "title": "Luz Blanca del Altar",
       "category": "Altar",
-      "gradientColors": ["#12131A", "#2B2E3B", "#09090D"],
+      "gradientColors": [
+        "#12131A",
+        "#2B2E3B",
+        "#09090D"
+      ],
       "accentColor": "#F5F2EB"
     }
   ]
