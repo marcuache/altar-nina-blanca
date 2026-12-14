@@ -15,6 +15,7 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useAppState } from '../../context/AppStateContext';
+import { ShareQuoteModal } from '../../components/ShareQuoteModal';
 import { EN_CANDLE_COLORS } from '../../data/enContent';
 import { ALTAR_HERO_IMAGE } from '../../data/localWallpapers';
 import { CANDLE_COLORS } from '../../data/seedContent';
@@ -40,10 +41,12 @@ export default function AltarScreen() {
     candle,
     candleRemainingMs,
     todayReading,
+    streakDays,
     refreshRemoteContent,
   } = useAppState();
   const [refreshing, setRefreshing] = useState(false);
   const [notifEnabled, setNotifEnabled] = useState(false);
+  const [shareCardVisible, setShareCardVisible] = useState(false);
 
   useEffect(() => {
     isDailyReminderEnabled().then(setNotifEnabled);
@@ -118,6 +121,21 @@ export default function AltarScreen() {
           </LinearGradient>
         </View>
 
+        {/* Racha diaria */}
+        <View style={styles.streakRow}>
+          <View style={styles.streakPill}>
+            <Ionicons name="flame" size={14} color="#FFB300" />
+            <Text style={styles.streakText}>
+              {isEn
+                ? `${streakDays} day${streakDays === 1 ? '' : 's'} streak`
+                : `${streakDays} ${streakDays === 1 ? 'día seguido' : 'días seguidos'}`}
+            </Text>
+          </View>
+          <Text style={styles.streakHint}>
+            {isEn ? 'Visit daily for new quotes' : 'Entra diario por frases nuevas'}
+          </Text>
+        </View>
+
         {/* Tarjeta principal: Frase y Oración del día */}
         <LinearGradient
           colors={['#1E182B', '#14101D', '#100D16']}
@@ -150,14 +168,28 @@ export default function AltarScreen() {
             <Text style={styles.reflectionText}>{dailyPhrase.reflection}</Text>
           </View>
 
-          <TouchableOpacity
-            style={styles.shareBtn}
-            onPress={handleShare}
-            activeOpacity={0.85}
-          >
-            <Ionicons name="share-social-outline" size={18} color="#120E08" />
-            <Text style={styles.shareBtnText}>{T.home.sharePrayer}</Text>
-          </TouchableOpacity>
+          <View style={styles.shareRow}>
+            <TouchableOpacity
+              style={[styles.shareBtn, { flex: 1 }]}
+              onPress={() => setShareCardVisible(true)}
+              activeOpacity={0.85}
+            >
+              <Ionicons name="image-outline" size={18} color="#120E08" />
+              <Text style={styles.shareBtnText}>
+                {isEn ? 'Share image' : 'Compartir imagen'}
+              </Text>
+            </TouchableOpacity>
+            <TouchableOpacity
+              style={styles.shareTextBtn}
+              onPress={handleShare}
+              activeOpacity={0.85}
+            >
+              <Ionicons name="share-social-outline" size={18} color="#D4AF37" />
+              <Text style={styles.shareTextBtnLabel}>
+                {isEn ? 'Text' : 'Texto'}
+              </Text>
+            </TouchableOpacity>
+          </View>
         </LinearGradient>
 
         {/* Estado de Veladora */}
@@ -239,6 +271,12 @@ export default function AltarScreen() {
           />
         </View>
       </ScrollView>
+
+      <ShareQuoteModal
+        visible={shareCardVisible}
+        phrase={dailyPhrase}
+        onClose={() => setShareCardVisible(false)}
+      />
     </SafeAreaView>
   );
 }
@@ -413,6 +451,54 @@ const styles = StyleSheet.create({
     color: '#120E08',
     fontSize: 14,
     fontWeight: '800',
+  },
+  shareRow: {
+    marginTop: 18,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+  },
+  shareTextBtn: {
+    marginTop: 18,
+    borderWidth: 1,
+    borderColor: '#D4AF37',
+    borderRadius: 14,
+    paddingHorizontal: 14,
+    paddingVertical: 12,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+  },
+  shareTextBtnLabel: {
+    color: '#D4AF37',
+    fontSize: 13,
+    fontWeight: '800',
+  },
+  streakRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: 2,
+  },
+  streakPill: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    backgroundColor: 'rgba(255, 179, 0, 0.14)',
+    borderWidth: 1,
+    borderColor: 'rgba(255, 179, 0, 0.35)',
+    paddingHorizontal: 12,
+    paddingVertical: 6,
+    borderRadius: 999,
+  },
+  streakText: {
+    color: '#FFD54F',
+    fontSize: 12,
+    fontWeight: '800',
+  },
+  streakHint: {
+    color: '#8B839B',
+    fontSize: 12,
   },
   statusCard: {
     backgroundColor: '#14111C',

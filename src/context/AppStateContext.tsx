@@ -27,9 +27,15 @@ const STORAGE_KEYS = {
   AD_FREE: '@nina_blanca_ad_free_v1',
   CANDLE: '@nina_blanca_candle_v1',
   READING: '@nina_blanca_reading_v1',
+  STREAK: '@nina_blanca_streak_v1',
 };
 
 const CANDLE_DURATION_MS = 24 * 60 * 60 * 1000;
+
+interface StreakStorage {
+  count: number;
+  lastDateKey: string;
+}
 
 export interface CandleState {
   colorId: CandleColorId | null;
@@ -52,6 +58,7 @@ interface AppStateContextValue {
   candleRemainingMs: number;
   todayReading: FortuneReading | null;
   drawsToday: number;
+  streakDays: number;
   paywallVisible: boolean;
   setPaywallVisible: (visible: boolean) => void;
   lightCandle: (colorId: CandleColorId, intention: string) => Promise<void>;
@@ -76,21 +83,44 @@ export function AppStateProvider({ children }: { children: React.ReactNode }) {
   });
   const [candleRemainingMs, setCandleRemainingMs] = useState(0);
   const [readingStorage, setReadingStorage] = useState<DailyReadingStorage | null>(null);
+  const [streakDays, setStreakDays] = useState(1);
 
   useEffect(() => {
     let mounted = true;
     (async () => {
       try {
-        const [loadedContent, adFreeRaw, candleRaw, readingRaw] = await Promise.all([
-          loadContent(),
-          AsyncStorage.getItem(STORAGE_KEYS.AD_FREE),
-          AsyncStorage.getItem(STORAGE_KEYS.CANDLE),
-          AsyncStorage.getItem(STORAGE_KEYS.READING),
-        ]);
+        const [loadedContent, adFreeRaw, candleRaw, readingRaw, streakRaw] =
+          await Promise.all([
+            loadContent(),
+            AsyncStorage.getItem(STORAGE_KEYS.AD_FREE),
+            AsyncStorage.getItem(STORAGE_KEYS.CANDLE),
+            AsyncStorage.getItem(STORAGE_KEYS.READING),
+            AsyncStorage.getItem(STORAGE_KEYS.STREAK),
+          ]);
 
         if (!mounted) return;
         setContent(loadedContent);
         setIsAdFree(adFreeRaw === 'true');
+
+        // Racha diaria de visitas
+        const todayKey = getTodayKey();
+        const yesterday = new Date();
+        yesterday.setDate(yesterday.getDate() - 1);
+        const yesterdayKey = getTodayKey(yesterday);
+        let nextStreak: StreakStorage = { count: 1, lastDateKey: todayKey };
+        if (streakRaw) {
+          const parsedStreak = JSON.parse(streakRaw) as StreakStorage;
+          if (parsedStreak.lastDateKey === todayKey) {
+            nextStreak = parsedStreak;
+          } else if (parsedStreak.lastDateKey === yesterdayKey) {
+            nextStreak = {
+              count: Math.max(1, (parsedStreak.count || 0) + 1),
+              lastDateKey: todayKey,
+            };
+          }
+        }
+        setStreakDays(nextStreak.count);
+        await AsyncStorage.setItem(STORAGE_KEYS.STREAK, JSON.stringify(nextStreak));
 
         if (candleRaw) {
           const parsedCandle = JSON.parse(candleRaw) as CandleState;
@@ -238,6 +268,7 @@ export function AppStateProvider({ children }: { children: React.ReactNode }) {
           readingStorage && readingStorage.dateKey === getTodayKey()
             ? readingStorage.drawsToday
             : 0,
+        streakDays,
         paywallVisible,
         setPaywallVisible,
         lightCandle,

@@ -40,28 +40,63 @@ export default function VeladoraScreen() {
     candleList.find((c) => c.id === (isLit ? candle.colorId : selectedId)) ??
     candleList[0];
 
+  const CANDLE_DURATION_MS = 24 * 60 * 60 * 1000;
+  const waxPercent = isLit
+    ? Math.max(8, Math.min(100, Math.round((candleRemainingMs / CANDLE_DURATION_MS) * 100)))
+    : 100;
+  const flickerSway = useRef(new Animated.Value(0)).current;
+
   useEffect(() => {
     if (!isLit) {
       pulse.setValue(1);
+      flickerSway.setValue(0);
       return;
     }
-    const anim = Animated.loop(
+    const pulseAnim = Animated.loop(
       Animated.sequence([
         Animated.timing(pulse, {
-          toValue: 1.15,
-          duration: 900,
+          toValue: 1.18,
+          duration: 680,
           useNativeDriver: true,
         }),
         Animated.timing(pulse, {
-          toValue: 0.96,
-          duration: 900,
+          toValue: 0.92,
+          duration: 540,
+          useNativeDriver: true,
+        }),
+        Animated.timing(pulse, {
+          toValue: 1.09,
+          duration: 420,
           useNativeDriver: true,
         }),
       ])
     );
-    anim.start();
-    return () => anim.stop();
-  }, [isLit, pulse]);
+    const swayAnim = Animated.loop(
+      Animated.sequence([
+        Animated.timing(flickerSway, {
+          toValue: 1,
+          duration: 750,
+          useNativeDriver: true,
+        }),
+        Animated.timing(flickerSway, {
+          toValue: -1,
+          duration: 850,
+          useNativeDriver: true,
+        }),
+      ])
+    );
+    pulseAnim.start();
+    swayAnim.start();
+    return () => {
+      pulseAnim.stop();
+      swayAnim.stop();
+    };
+  }, [isLit, pulse, flickerSway]);
+
+  const flameRotate = flickerSway.interpolate({
+    inputRange: [-1, 1],
+    outputRange: ['-6deg', '6deg'],
+  });
 
   const handleLight = async () => {
     await lightCandle(selectedId, intention);
@@ -91,21 +126,38 @@ export default function VeladoraScreen() {
               />
             ) : null}
 
-            <View style={styles.flameWrapper}>
-              <Ionicons
-                name="flame"
-                size={46}
-                color={isLit ? '#FFB300' : '#3C354A'}
-              />
-            </View>
-
-            <View
+            {/* Flama multicapa animada */}
+            <Animated.View
               style={[
-                styles.candleGlass,
-                { backgroundColor: displayColor.waxColor },
+                styles.flameWrapper,
+                isLit && {
+                  transform: [{ rotate: flameRotate }, { scaleY: pulse }],
+                },
               ]}
             >
+              {isLit ? (
+                <View style={styles.realisticFlameOuter}>
+                  <View style={styles.realisticFlameMid}>
+                    <View style={styles.realisticFlameCore} />
+                  </View>
+                </View>
+              ) : (
+                <View style={styles.unlitWick} />
+              )}
+            </Animated.View>
+
+            {/* Vaso de cristal con cera consumiéndose */}
+            <View style={styles.candleGlassShell}>
               <View style={styles.candleHighlight} />
+              <View
+                style={[
+                  styles.candleWaxFill,
+                  {
+                    height: `${waxPercent}%`,
+                    backgroundColor: displayColor.waxColor,
+                  },
+                ]}
+              />
             </View>
           </View>
 
@@ -116,7 +168,7 @@ export default function VeladoraScreen() {
             <View style={styles.litBadge}>
               <Ionicons name="time-outline" size={15} color="#D4AF37" />
               <Text style={styles.litBadgeText}>
-                {formatTimer(candleRemainingMs)}
+                {formatTimer(candleRemainingMs)} · {waxPercent}%
               </Text>
             </View>
           ) : null}
@@ -271,19 +323,60 @@ const styles = StyleSheet.create({
     marginBottom: -6,
     zIndex: 2,
   },
-  candleGlass: {
-    width: 64,
-    height: 92,
-    borderRadius: 12,
+  candleGlassShell: {
+    width: 72,
+    height: 108,
+    borderRadius: 14,
     borderWidth: 2,
-    borderColor: 'rgba(255,255,255,0.2)',
+    borderColor: 'rgba(255,255,255,0.22)',
+    backgroundColor: 'rgba(255,255,255,0.04)',
     overflow: 'hidden',
+    justifyContent: 'flex-end',
+  },
+  candleWaxFill: {
+    width: '100%',
+    borderTopLeftRadius: 6,
+    borderTopRightRadius: 6,
   },
   candleHighlight: {
-    width: 12,
-    height: '100%',
+    position: 'absolute',
+    left: 10,
+    top: 0,
+    bottom: 0,
+    width: 10,
     backgroundColor: 'rgba(255,255,255,0.16)',
-    marginLeft: 8,
+    zIndex: 2,
+  },
+  realisticFlameOuter: {
+    width: 24,
+    height: 40,
+    borderRadius: 20,
+    backgroundColor: 'rgba(255, 143, 0, 0.85)',
+    alignItems: 'center',
+    justifyContent: 'flex-end',
+    paddingBottom: 4,
+  },
+  realisticFlameMid: {
+    width: 15,
+    height: 27,
+    borderRadius: 12,
+    backgroundColor: '#FFD54F',
+    alignItems: 'center',
+    justifyContent: 'flex-end',
+    paddingBottom: 3,
+  },
+  realisticFlameCore: {
+    width: 8,
+    height: 14,
+    borderRadius: 8,
+    backgroundColor: '#FFFDE7',
+  },
+  unlitWick: {
+    width: 4,
+    height: 12,
+    borderRadius: 2,
+    backgroundColor: '#4B435B',
+    marginBottom: 4,
   },
   candleName: {
     color: '#F6F1E7',

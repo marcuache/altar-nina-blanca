@@ -30,6 +30,9 @@ export async function buildVeladoraWidgetElement() {
         const remaining = CANDLE_DURATION_MS - (Date.now() - parsed.litAt);
         if (remaining > 0) {
           const info = CANDLE_COLORS.find((c) => c.id === parsed.colorId);
+          const remainingPercent = Math.round(
+            (remaining / CANDLE_DURATION_MS) * 100
+          );
           return (
             <VeladoraWidget
               isLit
@@ -37,6 +40,8 @@ export async function buildVeladoraWidgetElement() {
               remainingText={formatRemaining(remaining)}
               intention={parsed.intention}
               accentColor={info?.glowColor ?? '#D4AF37'}
+              waxColor={info?.waxColor ?? '#F5F2EB'}
+              remainingPercent={remainingPercent}
             />
           );
         }

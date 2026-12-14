@@ -601,6 +601,34 @@ export const SEED_WALLPAPERS: WallpaperItem[] = [
     gradientColors: ['#12081B', '#33144D', '#07040B'],
     accentColor: '#EA80FC',
   },
+  {
+    id: 'w-9',
+    title: 'Las 7 Veladoras',
+    category: 'Altar',
+    gradientColors: ['#120E1A', '#2C213D', '#08060C'],
+    accentColor: '#FFD54F',
+  },
+  {
+    id: 'w-10',
+    title: 'Búho de Sabiduría',
+    category: 'Protección',
+    gradientColors: ['#090D18', '#1A2742', '#05070D'],
+    accentColor: '#82B1FF',
+  },
+  {
+    id: 'w-11',
+    title: 'Altar Nocturno de Oro',
+    category: 'Abundancia',
+    gradientColors: ['#161006', '#3A280B', '#090603'],
+    accentColor: '#D4AF37',
+  },
+  {
+    id: 'w-12',
+    title: 'Guadaña Sagrada',
+    category: 'Protección',
+    gradientColors: ['#110E14', '#2A222E', '#070609'],
+    accentColor: '#E0C38C',
+  },
 ];
 
 export const SEED_PAYLOAD: RemoteContentPayload = {

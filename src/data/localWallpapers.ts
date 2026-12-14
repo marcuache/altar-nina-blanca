@@ -11,4 +11,8 @@ export const LOCAL_WALLPAPER_IMAGES: Record<string, ImageSourcePropType> = {
   'w-6': require('../../assets/wallpapers/vigilia-medianoche.jpg'),
   'w-7': require('../../assets/wallpapers/llama-prosperidad.jpg'),
   'w-8': require('../../assets/wallpapers/manto-sanacion.jpg'),
+  'w-9': require('../../assets/wallpapers/veladora-siete-colores.jpg'),
+  'w-10': require('../../assets/wallpapers/buho-sabiduria.jpg'),
+  'w-11': require('../../assets/wallpapers/altar-noche-oro.jpg'),
+  'w-12': require('../../assets/wallpapers/guadana-sagrada.jpg'),
 };
