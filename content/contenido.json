@@ -1,7 +1,56 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-16T03:33:53.138Z",
+  "version": 4,
+  "updatedAt": "2026-12-16T18:44:37.556Z",
   "phrases": [
+    {
+      "id": "p-1797446677556-0",
+      "title": "Manto Protector",
+      "phrase": "En el cobijo de su manto hallamos la calma que el mundo nos niega a diario.",
+      "prayer": "Santísima Muerte, envuélveme en tu manto blanco de paz. Guía mis pasos y aleja la angustia de mi corazón en este nuevo día.",
+      "reflection": "Camina con serenidad y confía en que cada dificultad tiene su tiempo de pasar."
+    },
+    {
+      "id": "p-1797446677556-1",
+      "title": "Sabiduría y Paciencia",
+      "phrase": "El tiempo no se detiene, pero enseña a vivir con templanza a quien sabe escuchar.",
+      "prayer": "Niña Blanca, concédeme la paciencia para aceptar lo que no puedo cambiar y la prudencia para actuar siempre con justicia.",
+      "reflection": "Antes de reaccionar ante una molestia, respira profundo y elige responder con calma."
+    },
+    {
+      "id": "p-1797446677556-2",
+      "title": "Claridad en el Sendero",
+      "phrase": "Ni la noche más densa apaga la luz de un corazón sincero y agradecido.",
+      "prayer": "Señora de la Noche, ilumina mis decisiones cotidianas y permite que la honestidad sea la guía de todos mis actos.",
+      "reflection": "Organiza tus prioridades de hoy y enfócate en resolver un asunto a la vez."
+    },
+    {
+      "id": "p-1797446677556-3",
+      "title": "Fortaleza Interior",
+      "phrase": "Quien comprende los ciclos de la vida florece con renovada fuerza tras cada caída.",
+      "prayer": "Madrecita querida, infunde firmeza en mi espíritu para superar el desánimo y seguir adelante con paso seguro.",
+      "reflection": "Reconoce tu propio esfuerzo y valora el camino que has recorrido hasta ahora."
+    },
+    {
+      "id": "p-1797446677556-4",
+      "title": "Gratitud Cotidiana",
+      "phrase": "La verdadera abundancia surge de agradecer el pan, la paz y la compañía sincera.",
+      "prayer": "Santa Muerte bondadosa, gracias te doy por la vida y el aprendizaje de este día. Que nunca falte la gratitud en mis labios.",
+      "reflection": "Dedica un instante al amanecer o al anochecer para agradecer tres cosas sencillas de tu jornada."
+    },
+    {
+      "id": "p-1797446677556-5",
+      "title": "Armonía en el Hogar",
+      "phrase": "Donde reinan el respeto y la comprensión, cualquier tormenta pierde su fuerza.",
+      "prayer": "Niña Hermosa, bendice las puertas de mi hogar, aparta los malos entendidos y permite que la concordia habite entre nosotros.",
+      "reflection": "Fomenta el diálogo amable con quienes te rodean y evita discusiones innecesarias."
+    },
+    {
+      "id": "p-1797446677556-6",
+      "title": "Rectitud y Verdad",
+      "phrase": "Las acciones nobles cimentan un destino firme; la verdad siempre abre camino.",
+      "prayer": "Señora de la Balanza, acompáñame en mis labores para actuar con rectitud y brindar un trato digno a cada persona que encuentre.",
+      "reflection": "Cumple hoy con tu palabra y mantén limpias tus intenciones en cada compromiso."
+    },
     {
       "id": "p-1797392033138-0",
       "title": "Manto de Paz",
@@ -116,6 +165,42 @@
     }
   ],
   "readings": [
+    {
+      "id": "r-1797446677556-0",
+      "symbol": "⚖️",
+      "title": "La Balanza Serena",
+      "message": "Llega un período de orden y claridad para solucionar asuntos pendientes. La equidad recompensará tus esfuerzos honestos.",
+      "advice": "Mantén la imparcialidad en desacuerdos ajenos y enfócate en tus propias responsabilidades.",
+      "luckyNumbers": "07 · 22 · 59",
+      "recommendedCandle": "blanca"
+    },
+    {
+      "id": "r-1797446677556-1",
+      "symbol": "🦉",
+      "title": "El Consejo Silencioso",
+      "message": "Tu intuición se afina para ayudarte a distinguir lo auténtico de lo pasajero. Escucha esa voz tranquila en tu interior.",
+      "advice": "Observa con detenimiento antes de emitir opiniones sobre situaciones nuevas.",
+      "luckyNumbers": "13 · 31 · 64",
+      "recommendedCandle": "azul"
+    },
+    {
+      "id": "r-1797446677556-2",
+      "symbol": "⏳",
+      "title": "El Ciclo Cumplido",
+      "message": "Una etapa que te pesaba concluye de forma natural para dar lugar a nuevos aprendizajes. Deja ir con gratitud lo que ya fue.",
+      "advice": "Despídete de rencores pasados para aligerar tu carga emocional.",
+      "luckyNumbers": "09 · 40 · 77",
+      "recommendedCandle": "morada"
+    },
+    {
+      "id": "r-1797446677556-3",
+      "symbol": "🕯️",
+      "title": "La Llama Firme",
+      "message": "Una chispa de esperanza renueva tu motivación para proyectos que tenías en pausa. La perseverancia diaria dará sus frutos.",
+      "advice": "Anota tus metas a corto plazo y da el primer paso práctico para concretarlas.",
+      "luckyNumbers": "11 · 33 · 88",
+      "recommendedCandle": "dorada"
+    },
     {
       "id": "r-1797392033138-0",
       "symbol": "⚖️",
