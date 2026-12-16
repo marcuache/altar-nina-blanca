@@ -1,7 +1,56 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-07T21:10:05.698Z",
+  "version": 3,
+  "updatedAt": "2026-12-16T03:33:53.138Z",
   "phrases": [
+    {
+      "id": "p-1797392033138-0",
+      "title": "Manto de Paz",
+      "phrase": "Bajo tu mirada serena encuentro la calma que el mundo muchas veces me niega.",
+      "prayer": "Señora mía, cobija mis pasos en esta jornada y aleja la zozobra de mi mente. Permíteme caminar con la frente en alto y el corazón sereno frente a cualquier reto.",
+      "reflection": "Respira profundo y mantén la templanza antes de reaccionar ante los contratiempos de hoy."
+    },
+    {
+      "id": "p-1797392033138-1",
+      "title": "Gratitud en el Camino",
+      "phrase": "Cada despertar es un ciclo nuevo que honro con esfuerzo, respeto y rectitud.",
+      "prayer": "Niña Blanca, gracias por sostenerme cuando mis fuerzas flaquean y por alumbrar mis horas oscuras. Que mis acciones diarias sean reflejo de gratitud y prudencia.",
+      "reflection": "Agradece sinceramente a quien te brinde apoyo, pues la humildad fortalece tu espíritu."
+    },
+    {
+      "id": "p-1797392033138-2",
+      "title": "Claridad y Discernimiento",
+      "phrase": "La verdadera fortaleza radica en saber cuándo hablar y cuándo avanzar en silencio.",
+      "prayer": "Madrina querida, aclara mis dudas y guía mi discernimiento frente a las encrucijadas cotidianas. Ayúdame a elegir siempre la verdad y el crecimiento personal.",
+      "reflection": "Evita discusiones que no aportan; enfoca tu energía en concluir tus deberes primordiales."
+    },
+    {
+      "id": "p-1797392033138-3",
+      "title": "Fortaleza en la Espera",
+      "phrase": "El tiempo es un maestro sabio que recompensa a quienes perseveran con paciencia.",
+      "prayer": "Señora del Tiempo, concédeme serenidad para comprender los ritmos naturales de la vida. Que la impaciencia no nuble mi fe ni desvíe mis metas.",
+      "reflection": "Confía en tus procesos formativos; los proyectos sólidos requieren constancia diaria."
+    },
+    {
+      "id": "p-1797392033138-4",
+      "title": "Lealtad y Devoción",
+      "phrase": "La lealtad no requiere promesas ruidosas, se demuestra con actos de respeto y rectitud.",
+      "prayer": "Flaca bendita, recibe mi respeto sincero en este día. Cuida mi hogar, resguarda mi bienestar y el de quienes me acompañan con nobleza.",
+      "reflection": "Cumple hoy aquella tarea o compromiso personal que dejaste pendiente."
+    },
+    {
+      "id": "p-1797392033138-5",
+      "title": "Semilla de Prosperidad",
+      "phrase": "Quien administra con sabiduría y comparte con nobleza nunca carece de sustento.",
+      "prayer": "Hermosa Niña, guía mis esfuerzos hacia el trabajo digno y la estabilidad honrada. Que nunca falte el pan en mi mesa ni la caridad hacia quien lo necesita.",
+      "reflection": "Organiza tus recursos con orden y valora las bendiciones sencillas que ya posees."
+    },
+    {
+      "id": "p-1797392033138-6",
+      "title": "Balanza de la Vida",
+      "phrase": "La justicia divina encuentra su cauce perfecto sin necesidad de odio ni venganza.",
+      "prayer": "Guardiana del equilibrio, mantén mi mente limpia de rencores y mis juicios libres de soberbia. Que actúe siempre con imparcialidad y rectitud moral.",
+      "reflection": "Sé transparente en todos tus tratos comerciales y personales; tu integridad es tu mayor respaldo."
+    },
     {
       "id": "p-1796677805698-0",
       "title": "Manto de Paz",
@@ -67,6 +116,42 @@
     }
   ],
   "readings": [
+    {
+      "id": "r-1797392033138-0",
+      "symbol": "⚖️",
+      "title": "La Balanza Sagrada",
+      "message": "Las dudas que te inquietaban comienzan a disiparse ante la luz del orden y la razón.\nLas circunstancias se equilibran para devolverte la estabilidad y la calma que mereces.",
+      "advice": "Mantén una conducta recta y permite que los hechos hablen por ti sin entrar en pleitos.",
+      "luckyNumbers": "07 · 23 · 49",
+      "recommendedCandle": "blanca"
+    },
+    {
+      "id": "r-1797392033138-1",
+      "symbol": "🦉",
+      "title": "El Guardián de la Noche",
+      "message": "Tu intuición se encuentra especialmente lúcida frente a las intenciones de tu entorno.\nSabrás identificar qué caminos te favorecen y cuáles representan simples distracciones.",
+      "advice": "Préstale atención a tus corazonadas y analiza los detalles antes de firmar o acordar.",
+      "luckyNumbers": "11 · 34 · 62",
+      "recommendedCandle": "morada"
+    },
+    {
+      "id": "r-1797392033138-2",
+      "symbol": "⏳",
+      "title": "El Reloj Eterno",
+      "message": "Un periodo de incertidumbre concluye para abrir paso a etapas de fructífera cosecha.\nEl esfuerzo discreto que has realizado comenzará a manifestar resultados positivos.",
+      "advice": "Concluye viejos trámites y organiza tus espacios para recibir lo nuevo con orden.",
+      "luckyNumbers": "08 · 21 · 55",
+      "recommendedCandle": "dorada"
+    },
+    {
+      "id": "r-1797392033138-3",
+      "symbol": "🌹",
+      "title": "La Rosa del Altar",
+      "message": "Se favorecen la comprensión y la reconciliación en los lazos familiares más cercanos.\nEl diálogo sincero disolverá antiguos malentendidos si actúas desde la generosidad.",
+      "advice": "Dedica un momento de calidad a tus seres queridos y aprende a pasar la página.",
+      "luckyNumbers": "03 · 16 · 78",
+      "recommendedCandle": "roja"
+    },
     {
       "id": "r-1796677805698-0",
       "symbol": "⚖️",
