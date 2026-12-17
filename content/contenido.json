@@ -1,7 +1,56 @@
 {
-  "version": 4,
-  "updatedAt": "2026-12-16T18:44:37.556Z",
+  "version": 5,
+  "updatedAt": "2026-12-17T14:58:52.230Z",
   "phrases": [
+    {
+      "id": "p-1797519532230-0",
+      "title": "Manto de Protección",
+      "phrase": "Bajo tu sombra encuentro la calma en medio de la tormenta más incierta.",
+      "prayer": "Madrecita querida, cubre mis pasos con tu manto sagrado. Aparta de mi camino la confusión y concédeme serenidad para obrar con bien.",
+      "reflection": "Hoy elige responder con calma antes de reaccionar impulsivamente ante los retos del día."
+    },
+    {
+      "id": "p-1797519532230-1",
+      "title": "Claridad y Sabiduría",
+      "phrase": "La verdad no teme al tiempo; la luz interior disipa cualquier penumbra.",
+      "prayer": "Niña Blanca, guía mi entendimiento para ver las cosas tal como son. Que tu presencia me recuerde el valor de la honestidad y la templanza.",
+      "reflection": "Dedica unos minutos a escuchar tus propios pensamientos antes de tomar una decisión importante."
+    },
+    {
+      "id": "p-1797519532230-2",
+      "title": "Gratitud Cotidiana",
+      "phrase": "Agradecer por el día presente es abrir la puerta a la verdadera abundancia del alma.",
+      "prayer": "Señora bondadosa, te doy gracias por el sustento, la labor y el aprendizaje de hoy. Que mi corazón permanezca humilde y agradecido.",
+      "reflection": "Identifica tres aspectos sencillos de tu jornada por los que sientes gratitud sincera."
+    },
+    {
+      "id": "p-1797519532230-3",
+      "title": "Fuerza Interior",
+      "phrase": "No existe carga tan pesada que no pueda transformarse en templanza y experiencia.",
+      "prayer": "Compañera fiel, infunde valor en mi espíritu en las horas de duda. Ayúdame a recordar que dentro de mí reside la fortaleza para seguir adelante.",
+      "reflection": "Confía en tu capacidad de resiliencia; cada esfuerzo consciente construye tu bienestar."
+    },
+    {
+      "id": "p-1797519532230-4",
+      "title": "Equilibrio y Paz",
+      "phrase": "En el silencio del altar florece la paz que el ruido del mundo intenta ocultar.",
+      "prayer": "Santísima protectora, equilibra mis emociones y pacifica mi mente. Que en cada paso que dé hoy reinen la armonía y la prudencia.",
+      "reflection": "Evita involucrarte en discusiones ajenas que desgasten tu tranquilidad personal."
+    },
+    {
+      "id": "p-1797519532230-5",
+      "title": "Caminos Despejados",
+      "phrase": "Cuando caminas con rectitud, cada obstáculo se convierte en un peldaño de madurez.",
+      "prayer": "Niña hermosa, retira las dudas de mi mente y allana mi camino con sabiduría. Bendice mi labor diaria y a quienes aprecio con tu dulce amparo.",
+      "reflection": "Actúa con integridad en tus responsabilidades; la constancia siempre produce buenos frutos."
+    },
+    {
+      "id": "p-1797519532230-6",
+      "title": "Paciencia y Sosiego",
+      "phrase": "Todo ciclo tiene su tiempo; quien aprende a esperar con fe encuentra serenidad.",
+      "prayer": "Madre piadosa, concédeme la paciencia necesaria para comprender los ritmos de la vida. Que jamás pierda la fe en el porvenir ni la compasión.",
+      "reflection": "No te apresures en forzar resultados; enfócate en dar lo mejor de ti en el momento presente."
+    },
     {
       "id": "p-1797446677556-0",
       "title": "Manto Protector",
@@ -165,6 +214,42 @@
     }
   ],
   "readings": [
+    {
+      "id": "r-1797519532230-0",
+      "symbol": "⚖️",
+      "title": "La Balanza de la Rectitud",
+      "message": "La armonía regresa a tus asuntos mediante el trato justo y la honestidad. Lo que se siembra con moderación florece en tranquilidad duradera.",
+      "advice": "Toma decisiones fundamentadas en la justicia y la empatía hacia quienes te rodean.",
+      "luckyNumbers": "07 · 22 · 59",
+      "recommendedCandle": "blanca"
+    },
+    {
+      "id": "r-1797519532230-1",
+      "symbol": "🦉",
+      "title": "El Vuelo de la Intuición",
+      "message": "Tu percepción interna se agudiza para discernir lo auténtico de lo superficial. Confía en la lucidez que nace de la quietud y la reflexión.",
+      "advice": "Observa con atención antes de emitir juicios apresurados sobre situaciones nuevas.",
+      "luckyNumbers": "13 · 31 · 64",
+      "recommendedCandle": "morada"
+    },
+    {
+      "id": "r-1797519532230-2",
+      "symbol": "⏳",
+      "title": "El Tiempo y la Constancia",
+      "message": "Cada etapa formativa cumple un propósito necesario en tu desarrollo personal. La perseverancia en tus metas cotidianas rendirá frutos sólidos.",
+      "advice": "Organiza tus prioridades del día y avanza paso a paso sin desesperar.",
+      "luckyNumbers": "04 · 18 · 82",
+      "recommendedCandle": "dorada"
+    },
+    {
+      "id": "r-1797519532230-3",
+      "symbol": "🕯️",
+      "title": "La Llama del Amparo",
+      "message": "Una atmósfera de serenidad y resguardo acompaña tus decisiones de hoy. La calma interior será tu mejor recurso frente a la prisa cotidiana.",
+      "advice": "Mantén ordenado tu espacio de trabajo o descanso para propiciar mayor claridad mental.",
+      "luckyNumbers": "09 · 27 · 45",
+      "recommendedCandle": "azul"
+    },
     {
       "id": "r-1797446677556-0",
       "symbol": "⚖️",
