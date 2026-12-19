@@ -1,7 +1,56 @@
 {
-  "version": 5,
-  "updatedAt": "2026-12-17T14:58:52.230Z",
+  "version": 6,
+  "updatedAt": "2026-12-19T13:57:41.422Z",
   "phrases": [
+    {
+      "id": "p-1797688661422-0",
+      "title": "Paz en la Transición",
+      "phrase": "La calma llega cuando aceptas que cada ciclo tiene su fin y su propio renacer.",
+      "prayer": "Niña Blanca, cobija mi corazón en momentos de incertidumbre. Dame la serenidad para comprender tus tiempos y caminar con fe cada día.",
+      "reflection": "Dedica unos minutos hoy a respirar profundo y soltar las cargas que escapan de tu control."
+    },
+    {
+      "id": "p-1797688661422-1",
+      "title": "Manto Protector",
+      "phrase": "Bajo tu mirada compasiva, ningún camino resulta solitario si se avanza con sinceridad.",
+      "prayer": "Madre protectora, extiende tu bendición sobre mi hogar y mis seres queridos. Guarda mis pasos de la envidia y preserva mi tranquilidad.",
+      "reflection": "Mantén la rectitud en tus palabras y no permitas que la discordia ajena altere tu paz."
+    },
+    {
+      "id": "p-1797688661422-2",
+      "title": "Sabiduría Silenciosa",
+      "phrase": "En la quietud del alma florecen las respuestas que el bullicio diario oculta.",
+      "prayer": "Guía espiritual, alumbra mis dudas con tu luz perpetua. Ayúdame a escuchar la voz de mi conciencia y a obrar con prudencia ante los demás.",
+      "reflection": "Evita responder con prisa; reflexiona antes de tomar una decisión importante."
+    },
+    {
+      "id": "p-1797688661422-3",
+      "title": "Gratitud Cotidiana",
+      "phrase": "Reconocer las bendiciones presentes es la ofrenda más hermosa que nace del corazón.",
+      "prayer": "Santísima Señora, gracias por el sustento, la salud y la fuerza para levantarme. Que mis manos sean nobles y generosas con quien necesite apoyo.",
+      "reflection": "Agradece sinceramente un gesto amable recibido hoy, por pequeño que parezca."
+    },
+    {
+      "id": "p-1797688661422-4",
+      "title": "Equilibrio Justo",
+      "phrase": "La balanza de la vida siempre devuelve la armonía a quien actúa con nobleza.",
+      "prayer": "Señora de la Balanza, mantén el equilibrio en mis pensamientos y la honestidad en mis obras. Que la verdad sea siempre mi estandarte.",
+      "reflection": "Sé equitativo en tus tratos y no juzgues sin conocer la historia completa."
+    },
+    {
+      "id": "p-1797688661422-5",
+      "title": "Fortaleza Interior",
+      "phrase": "No temas a los momentos difíciles; el espíritu se templa en la adversidad.",
+      "prayer": "Hermana Blanca, infunde valentía en mi pecho cuando sienta flaquear. Recuérdame que dentro de mí habita la resistencia para salir adelante.",
+      "reflection": "Recuerda los obstáculos que ya has superado y confía en tu capacidad de sobreponerte."
+    },
+    {
+      "id": "p-1797688661422-6",
+      "title": "Caminos Despejados",
+      "phrase": "Avanza con determinación; cuando tu intención es pura, los senderos se abren con nobleza.",
+      "prayer": "Madre bondadosa, retira los temores que atan mis pasos e impulsa mis proyectos legítimos. Acompáñame en mi trabajo con empeño y esperanza.",
+      "reflection": "Da hoy el primer paso concreto hacia ese propósito que has postergado por temor."
+    },
     {
       "id": "p-1797519532230-0",
       "title": "Manto de Protección",
@@ -214,6 +263,42 @@
     }
   ],
   "readings": [
+    {
+      "id": "r-1797688661422-0",
+      "symbol": "⚖️",
+      "title": "La Balanza Serena",
+      "message": "Se avecinan días de claridad donde las dudas se disipan. La justicia y el entendimiento prevalecen en tus asuntos cotidianos.",
+      "advice": "Mantén la ecuanimidad y resuelve tus pendientes dialogando con serenidad.",
+      "luckyNumbers": "07 · 23 · 49",
+      "recommendedCandle": "blanca"
+    },
+    {
+      "id": "r-1797688661422-1",
+      "symbol": "🦉",
+      "title": "El Vuelo Sabio",
+      "message": "Tu percepción interna se encuentra más afinada de lo habitual. Observa con atención los detalles sutiles a tu alrededor.",
+      "advice": "Confía en tu intuición y reserva tus planes más valiosos hasta verlos madurar.",
+      "luckyNumbers": "11 · 36 · 58",
+      "recommendedCandle": "morada"
+    },
+    {
+      "id": "r-1797688661422-2",
+      "symbol": "⏳",
+      "title": "El Flujo del Tiempo",
+      "message": "Cada proyecto requiere su propio periodo de maduración; forzar las cosas genera desgaste innecesario. Todo llegará en su momento exacto.",
+      "advice": "Practica la paciencia consciente y continúa trabajando sin caer en la desesperación.",
+      "luckyNumbers": "04 · 19 · 72",
+      "recommendedCandle": "azul"
+    },
+    {
+      "id": "r-1797688661422-3",
+      "symbol": "🌹",
+      "title": "La Rosa Agradecida",
+      "message": "La reconciliación y los lazos de confianza encuentran un espacio favorable para fortalecerse. La gratitud abre puertas sinceras en tu entorno.",
+      "advice": "Expresa afecto a quienes te han acompañado en las buenas y en las malas.",
+      "luckyNumbers": "14 · 28 · 63",
+      "recommendedCandle": "roja"
+    },
     {
       "id": "r-1797519532230-0",
       "symbol": "⚖️",
