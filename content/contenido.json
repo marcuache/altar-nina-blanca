@@ -1,7 +1,56 @@
 {
-  "version": 6,
-  "updatedAt": "2026-12-19T13:57:41.422Z",
+  "version": 7,
+  "updatedAt": "2026-12-20T14:14:04.019Z",
   "phrases": [
+    {
+      "id": "p-1797776044019-0",
+      "title": "Manto Protector",
+      "phrase": "Bajo tu serena mirada hallo descanso y cobijo en medio de cualquier tormenta.",
+      "prayer": "Santísima Muerte, bendice mis pasos en este día y aleja toda turbación de mi espíritu. Que tu presencia silenciosa me recuerde que nunca camino en soledad.",
+      "reflection": "Afronta las dudas de hoy con calma; la serenidad mental es tu mejor escudo protector."
+    },
+    {
+      "id": "p-1797776044019-1",
+      "title": "Tiempo Sagrado",
+      "phrase": "La vida fluye en su curso natural; aprende a confiar en la sabiduría de la espera.",
+      "prayer": "Señora de la paciencia, enséñame a recibir cada momento sin angustia ni prisa desmedida. Guía mis decisiones con prudencia y mantén templado mi corazón.",
+      "reflection": "No apresures procesos importantes hoy; respira hondo y analiza tus alternativas con mente clara."
+    },
+    {
+      "id": "p-1797776044019-2",
+      "title": "Luz en el Sendero",
+      "phrase": "Tu claridad disipa la niebla de la incertidumbre y renueva el sentido de mi andar.",
+      "prayer": "Niña Blanca, ilumina mi entendimiento para reconocer la verdad en mis acciones y pensamientos. Permite que mis pasos construyan armonía y bienestar a mi alrededor.",
+      "reflection": "Sé sincero contigo mismo sobre las cosas que necesitas soltar para seguir progresando."
+    },
+    {
+      "id": "p-1797776044019-3",
+      "title": "Fuerza Interior",
+      "phrase": "En cada dificultad superada reside el testimonio vivo de tu inquebrantable fortaleza.",
+      "prayer": "Madre bondadosa, infunde firmeza en mi pecho cuando las jornadas se tornen pesadas. Recuérdame el valor que habita en mi interior para sobreponerme a cualquier tropiezo.",
+      "reflection": "Recuerda un obstáculo que lograste vencer en el pasado; hoy posees esa misma capacidad de superación."
+    },
+    {
+      "id": "p-1797776044019-4",
+      "title": "Armonía del Alma",
+      "phrase": "Quien cultiva la paz y el perdón camina ligero y sin ataduras por el mundo.",
+      "prayer": "Hermana Blanca, limpia mi corazón de rencores y amarguras que no me pertenecen. Enséñame a convivir con respeto y a custodiar mi tranquilidad ante todo.",
+      "reflection": "Elige perdonar y soltar una molestia menor; tu propia tranquilidad vale más que tener la razón."
+    },
+    {
+      "id": "p-1797776044019-5",
+      "title": "Balanza de la Verdad",
+      "phrase": "Camina siempre con rectitud, pues la verdad tarde o temprano encuentra su cauce.",
+      "prayer": "Señora Justiciera, vela por mis palabras para que sean siempre leales y constructivas. Mantén mis actos alineados con la dignidad, la nobleza y la honradez.",
+      "reflection": "Cumple hoy con tu palabra empeñada y actúa con total transparencia en tus compromisos."
+    },
+    {
+      "id": "p-1797776044019-6",
+      "title": "Gratitud Cotidiana",
+      "phrase": "Agradecer el aliento de vida en cada amanecer es honrar la belleza de la existencia.",
+      "prayer": "Niña Bonita, gracias por este nuevo día y por las bendiciones sencillas que me sostienen. Que mi agradecimiento se transforme en actos de gentileza hacia quienes me rodean.",
+      "reflection": "Antes de concluir tu jornada, identifica tres motivos sencillos por los que te sientes agradecido."
+    },
     {
       "id": "p-1797688661422-0",
       "title": "Paz en la Transición",
@@ -263,6 +312,42 @@
     }
   ],
   "readings": [
+    {
+      "id": "r-1797776044019-0",
+      "symbol": "🦉",
+      "title": "La Lechuza de la Sabiduría",
+      "message": "La serenidad nocturna revela verdades que el ruido del día oculta. Tu intuición te guiará con firmeza si escuchas tu voz interior.",
+      "advice": "Escucha atentamente antes de emitir una opinión en una conversación relevante.",
+      "luckyNumbers": "07 · 23 · 81",
+      "recommendedCandle": "morada"
+    },
+    {
+      "id": "r-1797776044019-1",
+      "symbol": "⚖️",
+      "title": "La Balanza de la Equidad",
+      "message": "Todo esfuerzo entregado con honestidad halla su recompensa en el momento preciso. Es tiempo de equilibrar tus deberes cotidianos con tu descanso.",
+      "advice": "Organiza tus tareas matutinas para reservar un momento de auténtica calma por la tarde.",
+      "luckyNumbers": "14 · 36 · 72",
+      "recommendedCandle": "azul"
+    },
+    {
+      "id": "r-1797776044019-2",
+      "symbol": "⏳",
+      "title": "El Reloj de la Paciencia",
+      "message": "Cada ciclo cumple una función transformadora en tu camino. Abraza el presente con determinación y deja marchar lo que ya no te aporta.",
+      "advice": "Despeja y ordena un rincón de tu habitación para propiciar un ambiente de renovación mental.",
+      "luckyNumbers": "09 · 45 · 60",
+      "recommendedCandle": "blanca"
+    },
+    {
+      "id": "r-1797776044019-3",
+      "symbol": "🌹",
+      "title": "La Rosa de la Gratitud",
+      "message": "Los vínculos sinceros se nutren de atenciones cotidianas y afecto leal. La calidez en tu trato abrirá puertas que parecían distantes.",
+      "advice": "Expresa un agradecimiento genuino a una persona que haya tenido un gesto amable contigo recientemente.",
+      "luckyNumbers": "03 · 28 · 51",
+      "recommendedCandle": "roja"
+    },
     {
       "id": "r-1797688661422-0",
       "symbol": "⚖️",
