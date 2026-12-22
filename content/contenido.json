@@ -1,7 +1,56 @@
 {
-  "version": 7,
-  "updatedAt": "2026-12-20T14:14:04.019Z",
+  "version": 8,
+  "updatedAt": "2026-12-22T15:41:29.522Z",
   "phrases": [
+    {
+      "id": "p-1797954089522-0",
+      "title": "La Paz en el Silencio",
+      "phrase": "En la quietud de tu altar, encuentra el refugio que calma las tormentas del alma y renueva tus fuerzas.",
+      "prayer": "Niña Blanca, te pido que envuelvas mi hogar en tu manto protector. Llena mis pensamientos de paz y guíame con sabiduría en cada paso que dé hoy.",
+      "reflection": "Tómate cinco minutos de silencio hoy para respirar profundo y soltar aquello que no puedes controlar."
+    },
+    {
+      "id": "p-1797954089522-1",
+      "title": "Caminando con Fe",
+      "phrase": "Cada amanecer es una nueva oportunidad para honrar la vida y caminar con paso firme hacia nuestros sueños.",
+      "prayer": "Flaca mía, gracias por un día más de existencia. Te pido salud para mi cuerpo, claridad para mi mente y fortaleza para mi espíritu.",
+      "reflection": "Enfoca tu energía en lo que sí puedes construir hoy, dejando atrás los remordimientos del pasado."
+    },
+    {
+      "id": "p-1797954089522-2",
+      "title": "El Valor de la Verdad",
+      "phrase": "La justicia y la honestidad son las bases sobre las cuales se construye un camino próspero y sin arrepentimientos.",
+      "prayer": "Señora de la balanza justa, ayúdame a obrar siempre con rectitud. Protégeme de la envidia y aleja de mí la falsedad.",
+      "reflection": "Sé honesto contigo mismo sobre tus prioridades actuales y ajusta el rumbo si es necesario."
+    },
+    {
+      "id": "p-1797954089522-3",
+      "title": "Transformación y Cambio",
+      "phrase": "Todo ciclo que se cierra deja espacio para que florezcan nuevas bendiciones en nuestra vida.",
+      "prayer": "Santa Muerte, dame la madurez para aceptar los cambios necesarios. Que tu luz ilumine las transiciones de mi camino.",
+      "reflection": "No temas a los finales; míralos como el inicio de una etapa de mayor madurez y aprendizaje."
+    },
+    {
+      "id": "p-1797954089522-4",
+      "title": "Amor y Respeto Propio",
+      "phrase": "Cuidar de ti mismo es el primer acto de gratitud hacia el don de la vida que se nos ha concedido.",
+      "prayer": "Madre protectora, enséñame a quererme con virtudes y defectos. Permíteme establecer límites sanos con quienes me rodean.",
+      "reflection": "Dedica un momento del día para consentirte con un buen hábito, un libro o simplemente descanso."
+    },
+    {
+      "id": "p-1797954089522-5",
+      "title": "La Fuerza en la Adversidad",
+      "phrase": "Ninguna prueba es eterna cuando se cuenta con la voluntad inquebrantable de salir adelante.",
+      "prayer": "Santísima, cuando las fuerzas flaqueen, sé tú el bastón que me sostiene y la luz que disipa la oscuridad.",
+      "reflection": "Recuerda una dificultad pasada que superaste; esa misma resiliencia vive hoy dentro de ti."
+    },
+    {
+      "id": "p-1797954089522-6",
+      "title": "Abundancia y Gratitud",
+      "phrase": "La verdadera abundancia se manifiesta cuando valoramos lo pequeño y compartimos lo que tenemos.",
+      "prayer": "Señora de los caminos, bendice el fruto de mi trabajo diario. Que el pan nunca falte en mi mesa ni la esperanza en mi corazón.",
+      "reflection": "Agradece al despertar por tres cosas sencillas que tengas hoy a tu alrededor."
+    },
     {
       "id": "p-1797776044019-0",
       "title": "Manto Protector",
@@ -312,6 +361,42 @@
     }
   ],
   "readings": [
+    {
+      "id": "r-1797954089522-0",
+      "symbol": "⚖️",
+      "title": "La Balanza del Equilibrio",
+      "message": "Es momento de equilibrar tus responsabilidades personales y laborales para evitar el desgaste innecesario.",
+      "advice": "Prioriza tus tareas y aprende a decir 'no' a aquello que drena tu energía vital.",
+      "luckyNumbers": "07 · 21 · 45",
+      "recommendedCandle": "dorada"
+    },
+    {
+      "id": "r-1797954089522-1",
+      "symbol": "🦉",
+      "title": "La Sabiduría Nocturna",
+      "message": "Una respuesta que has estado buscando se revelará pronto si prestas atención a tus intuiciones.",
+      "advice": "Escucha tu voz interior antes de tomar una decisión importante en el ámbito familiar.",
+      "luckyNumbers": "03 · 14 · 33",
+      "recommendedCandle": "blanca"
+    },
+    {
+      "id": "r-1797954089522-2",
+      "symbol": "🌹",
+      "title": "El Sendero del Afecto",
+      "message": "Las relaciones cercanas se fortalecen mediante la empatía y la comunicación sincera y afectuosa.",
+      "advice": "Ten un gesto de bondad inesperado con alguien que ha estado apoyándote últimamente.",
+      "luckyNumbers": "11 · 29 · 50",
+      "recommendedCandle": "roja"
+    },
+    {
+      "id": "r-1797954089522-3",
+      "symbol": "⏳",
+      "title": "La Paciencia del Tiempo",
+      "message": "Los proyectos a largo plazo requieren constancia; no desesperes si los resultados tardan en verse.",
+      "advice": "Mantén la disciplina en tus metas diarias y confía en el proceso natural de las cosas.",
+      "luckyNumbers": "09 · 22 · 38",
+      "recommendedCandle": "morada"
+    },
     {
       "id": "r-1797776044019-0",
       "symbol": "🦉",
