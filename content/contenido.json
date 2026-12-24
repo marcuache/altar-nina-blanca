@@ -1,7 +1,56 @@
 {
-  "version": 8,
-  "updatedAt": "2026-12-22T15:41:29.522Z",
+  "version": 9,
+  "updatedAt": "2026-12-24T15:35:17.241Z",
   "phrases": [
+    {
+      "id": "p-1798126517241-0",
+      "title": "Manto Protector",
+      "phrase": "Bajo tu sombra serena no existe el miedo, solo la calma de quien camina con fe y rectitud.",
+      "prayer": "Madre querida, cúbreme con tu velo protector en esta jornada. Aleja las malas intenciones de mi sendero y concédeme la templanza necesaria para avanzar con dignidad.",
+      "reflection": "Respira hondo antes de emitir cualquier juicio; tu mayor fortaleza hoy será mantener la mente fría y el corazón en paz."
+    },
+    {
+      "id": "p-1798126517241-1",
+      "title": "Equilibrio y Verdad",
+      "phrase": "El tiempo acomoda cada cosa en su lugar y la balanza divina jamás olvida las acciones sinceras.",
+      "prayer": "Señora Justiciera, guía mis pasos para conducirme siempre con honestidad y prudencia. Que mis palabras edifiquen entendimiento y que mis actos sean muestra de agradecimiento y respeto.",
+      "reflection": "Sé congruente entre lo que piensas y haces; la sinceridad abrirá caminos limpios y duraderos."
+    },
+    {
+      "id": "p-1798126517241-2",
+      "title": "Luz en la Penumbra",
+      "phrase": "Aun en la noche más espesa, una pequeña llama basta para recordarnos hacia dónde caminar.",
+      "prayer": "Niña Blanca, ilumina los rincones de mi mente cuando la incertidumbre intente nublar mi juicio. Sé mi faro callado y acompáñame a tomar decisiones sabias.",
+      "reflection": "Acepta los momentos de soledad como oportunidades para ordenar prioridades sin interferencias externas."
+    },
+    {
+      "id": "p-1798126517241-3",
+      "title": "Renovación Constante",
+      "phrase": "Cada ciclo que concluye deja una semilla fértil para edificar un futuro con mayor experiencia y madurez.",
+      "prayer": "Hermana bondadosa, enséñame a despedir con gratitud lo que ya no pertenece a mi presente. Abre mi corazón para recibir con humildad las nuevas lecciones de vida.",
+      "reflection": "Suelta los rencores antiguos; perdonar no borra el pasado, pero aligera la carga para seguir adelante."
+    },
+    {
+      "id": "p-1798126517241-4",
+      "title": "Paciencia y Fortaleza",
+      "phrase": "La fuerza duradera no nace del enfado ni del impulso, sino de la constancia serena del espíritu.",
+      "prayer": "Santísima Muerte, concédeme la paciencia de las montañas ante las dificultades diarias. Que mi trabajo honesto rinda frutos y que la armonía habite en mi hogar.",
+      "reflection": "Da un paso a la vez; no te angusties por llegar pronto a la meta, sino por disfrutar y aprender del camino."
+    },
+    {
+      "id": "p-1798126517241-5",
+      "title": "Gratitud Cotidiana",
+      "phrase": "Agradecer el aliento de vida, el cobijo y el esfuerzo diario transforma lo sencillo en bendición plena.",
+      "prayer": "Señora de la paz, gracias te doy por la salud de los míos y el pan sobre la mesa. Conserva en mi pecho la nobleza de compartir con quien menos tiene.",
+      "reflection": "Identifica al menos tres motivos sencillos para agradecer antes de que termine tu día."
+    },
+    {
+      "id": "p-1798126517241-6",
+      "title": "Sabiduría y Prudencia",
+      "phrase": "Quien aprende a guardar silencio cuando la tormenta ruge, encuentra la verdad que otros ignoran.",
+      "prayer": "Madre sabia, custodia mi boca para no herir con palabras ligeras ni entrar en discusiones vanas. Que tu presencia me recuerde la calma que habita en la prudencia.",
+      "reflection": "Escucha atentamente antes de responder; la discreción es el escudo más noble ante cualquier conflicto."
+    },
     {
       "id": "p-1797954089522-0",
       "title": "La Paz en el Silencio",
@@ -361,6 +410,42 @@
     }
   ],
   "readings": [
+    {
+      "id": "r-1798126517241-0",
+      "symbol": "🕯️",
+      "title": "La Flama de la Esperanza",
+      "message": "Las dudas que pesaban sobre tus hombros comienzan a desvanecerse con suavidad.\nTus esfuerzos discretos pronto mostrarán resultados favorables y transparentes.",
+      "advice": "Mantén firme tu optimismo y cuida la calidad de tus pensamientos desde las primeras horas de la mañana.",
+      "luckyNumbers": "07 · 23 · 51",
+      "recommendedCandle": "blanca"
+    },
+    {
+      "id": "r-1798126517241-1",
+      "symbol": "⚖️",
+      "title": "La Balanza Serena",
+      "message": "Es momento de equilibrar tus tiempos de descanso con tus obligaciones familiares y laborales.\nLa armonía retornará a tus asuntos si actúas con total ecuanimidad y paciencia.",
+      "advice": "Sé imparcial al resolver desacuerdos cotidianos y no tomes determinaciones bajo la influencia del enojo.",
+      "luckyNumbers": "11 · 34 · 62",
+      "recommendedCandle": "morada"
+    },
+    {
+      "id": "r-1798126517241-2",
+      "symbol": "⏳",
+      "title": "El Tiempo Maduro",
+      "message": "Cada proyecto requiere su tiempo propicio de maduración para sostenerse con firmeza.\nLo que genuinamente te corresponde llegará en el instante oportuno, sin prisa pero sin pausa.",
+      "advice": "Evita precipitaciones innecesarias; permite que las situaciones tomen su curso antes de intervenir.",
+      "luckyNumbers": "14 · 28 · 49",
+      "recommendedCandle": "dorada"
+    },
+    {
+      "id": "r-1798126517241-3",
+      "symbol": "🌹",
+      "title": "El Florecer de la Concordia",
+      "message": "Se visualiza un ciclo propicio para sanar diferencias personales mediante el diálogo sincero.\nLa empatía será la llave maestra para fortalecer lazos y disolver malos entendidos.",
+      "advice": "Exprésate desde el cariño y ten la disposición sincera de escuchar la perspectiva ajena.",
+      "luckyNumbers": "03 · 19 · 45",
+      "recommendedCandle": "roja"
+    },
     {
       "id": "r-1797954089522-0",
       "symbol": "⚖️",
