@@ -1,7 +1,56 @@
 {
-  "version": 9,
-  "updatedAt": "2026-12-24T15:35:17.241Z",
+  "version": 10,
+  "updatedAt": "2026-12-25T15:36:05.127Z",
   "phrases": [
+    {
+      "id": "p-1798212965127-0",
+      "title": "Manto de Serenidad",
+      "phrase": "En el silencio de tu presencia hallo la calma que el mundo me niega.",
+      "prayer": "Madre Santa, cobíjame bajo tu manto protector en esta jornada. Aparta la inquietud de mi pecho y guíame con paso firme y corazón sereno.",
+      "reflection": "Toma cinco minutos hoy para respirar hondo y soltar las cargas que no te corresponde llevar."
+    },
+    {
+      "id": "p-1798212965127-1",
+      "title": "Justicia y Verdad",
+      "phrase": "La balanza no se inclina con apariencias, sino con la rectitud del alma.",
+      "prayer": "Señora Justiciera, permite que la verdad ilumine mis decisiones y que la equidad reine a mi alrededor. Que mis actos sean testimonio de integridad.",
+      "reflection": "Actúa con honestidad en tus tratos de hoy, incluso cuando nadie te esté observando."
+    },
+    {
+      "id": "p-1798212965127-2",
+      "title": "Fuerza en la Adversidad",
+      "phrase": "Ninguna tormenta es eterna cuando se camina con fe y constancia.",
+      "prayer": "Niña Blanca, cuando el camino se torne cuesta arriba, recuérdame mi propia fortaleza. Sé faro en mi oscuridad y aliento en mi cansancio.",
+      "reflection": "Acepta los desafíos de hoy como lecciones que forjan tu carácter y temple."
+    },
+    {
+      "id": "p-1798212965127-3",
+      "title": "Paz en el Hogar",
+      "phrase": "La armonía florece donde la comprensión y el respeto echan raíces.",
+      "prayer": "Bendita Guardiana, cuida las puertas de mi casa y los corazones de quienes la habitan. Llena nuestros espacios de entendimiento y aleja todo conflicto.",
+      "reflection": "Elige la amabilidad sobre tener la razón en las conversaciones familiares de hoy."
+    },
+    {
+      "id": "p-1798212965127-4",
+      "title": "Sabiduría del Tiempo",
+      "phrase": "El reloj de la vida avanza con sabiduría; cada fruto madura en su sazón.",
+      "prayer": "Guía Piadosa, enséñame la virtud de la paciencia y a valorar el instante presente. Que sepa esperar con fe lo que con esfuerzo se construye.",
+      "reflection": "No apresures procesos que requieren tiempo; confía en tu ritmo natural de crecimiento."
+    },
+    {
+      "id": "p-1798212965127-5",
+      "title": "Claridad Mental",
+      "phrase": "Donde hay luz de entendimiento, las sombras de la duda se disipan.",
+      "prayer": "Hermana Sabia, despeja la confusión de mis pensamientos y dame discernimiento. Que cada paso que dé hoy esté guiado por la prudencia.",
+      "reflection": "Antes de tomar una decisión importante, escribe tus ideas para ordenar tus prioridades."
+    },
+    {
+      "id": "p-1798212965127-6",
+      "title": "Gratitud Diaria",
+      "phrase": "El alma agradecida encuentra bendición en lo más sencillo del día.",
+      "prayer": "Santísima Niña, te doy gracias por un nuevo amanecer y por el sustento en mi mesa. Que nunca falte en mi corazón el aprecio por los dones cotidianos.",
+      "reflection": "Agradece sinceramente al menos a tres personas que te brinden apoyo o atención hoy."
+    },
     {
       "id": "p-1798126517241-0",
       "title": "Manto Protector",
@@ -372,44 +421,45 @@
       "phrase": "Lo que siembras con dedicación y honradez, a su debido tiempo ofrecerá fruto noble.",
       "prayer": "Señora de la Balanza, acompaña mi labor diaria y enséñame a ser justo y generoso. Que mi sustento sea digno, limpio y compartido en paz.",
       "reflection": "Realiza un acto desinteresado de apoyo a un compañero o familiar sin esperar reconocimiento."
-    },
-    {
-      "id": "p-1796677805698-4",
-      "title": "Escudo Protector",
-      "phrase": "La verdadera protección comienza cuando cultivas la prudencia y la calma interior.",
-      "prayer": "Santísima guardiana, cuida mi andar de tropiezos y mantén mi pensamiento sereno. Haz de mi vida un espacio donde solo habiten la gratitud y el respeto.",
-      "reflection": "Cuida tus palabras al expresarte sobre los demás; la discreción es tu mayor fortaleza hoy."
-    },
-    {
-      "id": "p-1796677805698-5",
-      "title": "Renovación del Alma",
-      "phrase": "Cada ciclo que se cierra abre una puerta hacia un aprendizaje más elevado.",
-      "prayer": "Niña bondadosa, ayúdame a soltar el resentimiento y a recibir el presente con entendimiento. Que la esperanza renueve mis fuerzas para seguir creciendo.",
-      "reflection": "Ordena tu espacio personal para permitir que una atmósfera de claridad acompañe tus actividades."
-    },
-    {
-      "id": "p-1796677805698-6",
-      "title": "Gratitud Sincera",
-      "phrase": "El espíritu agradecido halla bendiciones en las lecciones cotidianas de la vida.",
-      "prayer": "Doy gracias por el don de la vida, por la salud y por tu compañía silenciosa y fiel. Permíteme ser siempre humilde ante el camino y leal a mis principios.",
-      "reflection": "Agradece internamente a tres personas que hayan aportado algo positivo a tu crecimiento."
-    },
-    {
-      "id": "p-1",
-      "title": "Camino firme y corazón tranquilo",
-      "phrase": "Quien camina con fe y obra con rectitud no teme a la tormenta; la Niña Blanca siempre equilibra la balanza a su tiempo.",
-      "prayer": "Gracias, Santa Muerte, por un día más de vida. Guía mis pasos, protege a los míos y dame fortaleza para superar cualquier prueba.",
-      "reflection": "Hoy actúa con calma antes de responder; la serenidad es tu mayor escudo."
-    },
-    {
-      "id": "p-2",
-      "title": "Puertas que se abren",
-      "phrase": "Ninguna puerta permanece cerrada cuando la constancia y la gratitud van de la mano.",
-      "prayer": "Niña Blanca, bendice mi trabajo y mis manos. Aparta los obstáculos del camino y permíteme ver las oportunidades que hoy llegan.",
-      "reflection": "Agradece lo que ya tienes antes de pedir lo que viene."
     }
   ],
   "readings": [
+    {
+      "id": "r-1798212965127-0",
+      "symbol": "⚖️",
+      "title": "La Balanza de la Rectitud",
+      "message": "Se aproximan acuerdos favorables y situaciones donde prevalecerá el orden justo. Mantén tu conducta intachable y verás resolverse los malentendidos.",
+      "advice": "Sé imparcial al juzgar a los demás y procura equilibrar tus deberes con tus momentos de descanso.",
+      "luckyNumbers": "07 · 14 · 21",
+      "recommendedCandle": "blanca"
+    },
+    {
+      "id": "r-1798212965127-1",
+      "symbol": "⏳",
+      "title": "El Reloj de la Oportunidad",
+      "message": "Un ciclo de incertidumbre está por cerrarse para dar paso a una etapa más estable. Reconoce el valor de cada día transcurrido y la madurez que has ganado.",
+      "advice": "Deja de posponer aquel proyecto pendiente; organiza tu tiempo y da el primer paso hoy mismo.",
+      "luckyNumbers": "03 · 19 · 42",
+      "recommendedCandle": "dorada"
+    },
+    {
+      "id": "r-1798212965127-2",
+      "symbol": "🦉",
+      "title": "La Mirada del Búho",
+      "message": "Tu intuición está lúcida para percibir lo que otros pasan por alto. Observa con calma los detalles antes de dar por sentado un acuerdo.",
+      "advice": "Escucha tus corazonadas y busca un momento de introspección antes de compartir tus planes.",
+      "luckyNumbers": "09 · 27 · 36",
+      "recommendedCandle": "morada"
+    },
+    {
+      "id": "r-1798212965127-3",
+      "symbol": "🌹",
+      "title": "La Rosa del Despertar",
+      "message": "Es momento de reconciliación personal y de valorar los afectos que nutren tu vida. La calidez regresará a tus relaciones si cultivas la empatía.",
+      "advice": "Expresa tu aprecio con hechos concretos y brinda una palabra reconfortante a quien lo necesite.",
+      "luckyNumbers": "11 · 28 · 55",
+      "recommendedCandle": "roja"
+    },
     {
       "id": "r-1798126517241-0",
       "symbol": "🕯️",
