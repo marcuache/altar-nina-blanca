@@ -1,7 +1,56 @@
 {
-  "version": 10,
-  "updatedAt": "2026-12-25T15:36:05.127Z",
+  "version": 11,
+  "updatedAt": "2026-12-26T14:51:48.256Z",
   "phrases": [
+    {
+      "id": "p-1798296708256-0",
+      "title": "Manto de Paz",
+      "phrase": "Bajo la serenidad de tu presencia, encuentro el silencio que calma mi mente y aclara mi camino.",
+      "prayer": "Santísima Muerte Blanca, resguarda mis pensamientos con tu manto sereno. Llena mi hogar de armonía y permíteme actuar siempre con bondad y templanza.",
+      "reflection": "Tómate cinco minutos de silencio consciente hoy antes de tomar cualquier decisión importante."
+    },
+    {
+      "id": "p-1798296708256-1",
+      "title": "Fortaleza Interior",
+      "phrase": "En los momentos de incertidumbre, tu guía me recuerda que la valentía reside en el corazón paciente.",
+      "prayer": "Niña Bonita, concédeme firmeza para afrontar los desafíos diarios sin perder la calma. Que tu luz alumbre mi andar y aleje todo desánimo.",
+      "reflection": "Reconoce tus propios límites sin juzgarte y busca un balance saludable entre esfuerzo y descanso."
+    },
+    {
+      "id": "p-1798296708256-2",
+      "title": "Gratitud y Abundancia",
+      "phrase": "La verdadera riqueza florece en el alma agradecida que sabe valorar cada bendición compartida.",
+      "prayer": "Señora mía, gracias por el sustento de cada jornada y por abrir caminos de trabajo honesto. Enséñame a ser generoso y humilde en todo momento.",
+      "reflection": "Agradece hoy por tres cosas sencillas que sueles dar por sentadas en tu rutina diaria."
+    },
+    {
+      "id": "p-1798296708256-3",
+      "title": "Discernimiento y Prudencia",
+      "phrase": "Mirar la realidad con calma es el primer paso para caminar con pasos firmes hacia la verdad.",
+      "prayer": "Sabia Protectora, aclara mi visión ante la confusión y guíame con rectitud. Que mis palabras sean justas y mis acciones reflejen tranquilidad.",
+      "reflection": "Escucha con atención antes de responder en una conversación difícil; la prudencia es tu mejor aliada."
+    },
+    {
+      "id": "p-1798296708256-4",
+      "title": "Renovación Espiritual",
+      "phrase": "Cada amanecer es una oportunidad sagrada para soltar el pasado y comenzar con esperanza renovada.",
+      "prayer": "Madrecita amada, alivia mi espíritu de rencores y cargas innecesarias. Renueva mi energía para avanzar con libertad y enfoque positivo.",
+      "reflection": "Despréndete de un objeto innecesario o de un pensamiento rumiante para abrir espacio a lo nuevo."
+    },
+    {
+      "id": "p-1798296708256-5",
+      "title": "Rectitud y Verdad",
+      "phrase": "La nobleza de tus actos siempre hablará con mayor claridad que cualquier palabra o apariencia.",
+      "prayer": "Guardiana de la Balanza, acompáñame para obrar con honestidad en mis tratos. Que jamás falte la rectitud en mis decisiones ni la empatía hacia el prójimo.",
+      "reflection": "Actúa hoy con total transparencia, incluso en las pequeñas cosas cotidianas que nadie observa."
+    },
+    {
+      "id": "p-1798296708256-6",
+      "title": "Luz en el Sendero",
+      "phrase": "Aunque la noche parezca densa, la fe firme enciende la llama que disipa toda duda.",
+      "prayer": "Hermana Blanca, sé mi faro cuando los rumbos se vuelvan confusos. Permíteme ser también un instrumento de serenidad y apoyo para quienes me rodean.",
+      "reflection": "Dedica una palabra de aliento sincera a alguien cercano que percibas abrumado o distante."
+    },
     {
       "id": "p-1798212965127-0",
       "title": "Manto de Serenidad",
@@ -372,58 +421,45 @@
       "phrase": "El tiempo es un maestro sabio que recompensa a quienes perseveran con paciencia.",
       "prayer": "Señora del Tiempo, concédeme serenidad para comprender los ritmos naturales de la vida. Que la impaciencia no nuble mi fe ni desvíe mis metas.",
       "reflection": "Confía en tus procesos formativos; los proyectos sólidos requieren constancia diaria."
-    },
-    {
-      "id": "p-1797392033138-4",
-      "title": "Lealtad y Devoción",
-      "phrase": "La lealtad no requiere promesas ruidosas, se demuestra con actos de respeto y rectitud.",
-      "prayer": "Flaca bendita, recibe mi respeto sincero en este día. Cuida mi hogar, resguarda mi bienestar y el de quienes me acompañan con nobleza.",
-      "reflection": "Cumple hoy aquella tarea o compromiso personal que dejaste pendiente."
-    },
-    {
-      "id": "p-1797392033138-5",
-      "title": "Semilla de Prosperidad",
-      "phrase": "Quien administra con sabiduría y comparte con nobleza nunca carece de sustento.",
-      "prayer": "Hermosa Niña, guía mis esfuerzos hacia el trabajo digno y la estabilidad honrada. Que nunca falte el pan en mi mesa ni la caridad hacia quien lo necesita.",
-      "reflection": "Organiza tus recursos con orden y valora las bendiciones sencillas que ya posees."
-    },
-    {
-      "id": "p-1797392033138-6",
-      "title": "Balanza de la Vida",
-      "phrase": "La justicia divina encuentra su cauce perfecto sin necesidad de odio ni venganza.",
-      "prayer": "Guardiana del equilibrio, mantén mi mente limpia de rencores y mis juicios libres de soberbia. Que actúe siempre con imparcialidad y rectitud moral.",
-      "reflection": "Sé transparente en todos tus tratos comerciales y personales; tu integridad es tu mayor respaldo."
-    },
-    {
-      "id": "p-1796677805698-0",
-      "title": "Manto de Paz",
-      "phrase": "Bajo la serenidad de tu presencia hallo calma en medio de cualquier tormenta.",
-      "prayer": "Señora protectora, envuelve mi hogar en tu sosiego y guía mis pasos con rectitud. Que la armonía florezca en cada rincón de mi jornada.",
-      "reflection": "Tómate cinco minutos de silencio consciente antes de reaccionar ante una situación tensa."
-    },
-    {
-      "id": "p-1796677805698-1",
-      "title": "Claridad en el Sendero",
-      "phrase": "La noche más densa no apaga la luz que guía a un corazón sincero y constante.",
-      "prayer": "Niña Blanca, disipa las dudas de mi mente y aleja la confusión de mis pensamientos. Dame la templanza para discernir lo correcto en cada decisión.",
-      "reflection": "Escribe tus prioridades matutinas y concéntrate en avanzar un paso firme a la vez."
-    },
-    {
-      "id": "p-1796677805698-2",
-      "title": "Fuerza Interior",
-      "phrase": "No existe obstáculo insuperable cuando la fe y la disciplina caminan de la mano.",
-      "prayer": "Madrecita, infunde valor en mi espíritu para sostener mis metas con honestidad. Que tu sabiduría inspire mis actos y mi trato hacia el prójimo.",
-      "reflection": "Reconoce un esfuerzo personal reciente y úsalo como motivación para afrontar los retos de hoy."
-    },
-    {
-      "id": "p-1796677805698-3",
-      "title": "Cosecha Justa",
-      "phrase": "Lo que siembras con dedicación y honradez, a su debido tiempo ofrecerá fruto noble.",
-      "prayer": "Señora de la Balanza, acompaña mi labor diaria y enséñame a ser justo y generoso. Que mi sustento sea digno, limpio y compartido en paz.",
-      "reflection": "Realiza un acto desinteresado de apoyo a un compañero o familiar sin esperar reconocimiento."
     }
   ],
   "readings": [
+    {
+      "id": "r-1798296708256-0",
+      "symbol": "🦉",
+      "title": "El Vuelo del Búho",
+      "message": "La intuición se agudiza para mostrarte qué caminos transitar con sosiego. Confía en lo que percibes en silencio y no apresures conclusiones prematuras.",
+      "advice": "Dedica tiempo a la observación antes de emitir una opinión en tu entorno laboral o familiar.",
+      "luckyNumbers": "07 · 23 · 88",
+      "recommendedCandle": "morada"
+    },
+    {
+      "id": "r-1798296708256-1",
+      "symbol": "⚖️",
+      "title": "La Balanza Sagrada",
+      "message": "El equilibrio se restablece cuando atiendes tanto tus deberes como tu bienestar personal. Todo esfuerzo sincero encontrará su debida recompensa con disciplina.",
+      "advice": "Organiza tus prioridades y compromisos con un criterio transparente y equitativo.",
+      "luckyNumbers": "14 · 36 · 72",
+      "recommendedCandle": "verde"
+    },
+    {
+      "id": "r-1798296708256-2",
+      "symbol": "🕯️",
+      "title": "La Llama Serena",
+      "message": "La calidez de la esperanza disuelve la incertidumbre y devuelve el entusiasmo a tus proyectos. Una etapa de claridad mental te permitirá desenredar asuntos pendientes.",
+      "advice": "Haz una pausa de respiración profunda cada vez que sientas prisa injustificada.",
+      "luckyNumbers": "03 · 19 · 55",
+      "recommendedCandle": "blanca"
+    },
+    {
+      "id": "r-1798296708256-3",
+      "symbol": "⏳",
+      "title": "El Reloj de Arena",
+      "message": "Cada proceso vital requiere su propio tiempo de maduración; forzar los resultados solo genera desgaste. Abraza el presente con aceptación y constancia.",
+      "advice": "Practica la paciencia activa frente a trámites o respuestas que dependen de otros.",
+      "luckyNumbers": "11 · 40 · 63",
+      "recommendedCandle": "dorada"
+    },
     {
       "id": "r-1798212965127-0",
       "symbol": "⚖️",
@@ -747,24 +783,6 @@
       "advice": "Expresa tus opiniones con asertividad y gentileza para mantener la armonía en tus círculos cercanos.",
       "luckyNumbers": "11 · 26 · 60",
       "recommendedCandle": "azul"
-    },
-    {
-      "id": "r-1",
-      "symbol": "⚖️",
-      "title": "La Balanza Equilibrada",
-      "message": "Un asunto pendiente relacionado con dinero o un acuerdo laboral comienza a inclinarse a tu favor.",
-      "advice": "Revisa los detalles con calma y no firmes ni prometas nada por impulso.",
-      "luckyNumbers": "07 · 14 · 33",
-      "recommendedCandle": "dorada"
-    },
-    {
-      "id": "r-2",
-      "symbol": "🕯️",
-      "title": "La Llama Firme",
-      "message": "Tu energía se estabiliza después de días de tensión. Llega una noticia que devuelve tranquilidad a tu hogar.",
-      "advice": "Agradece hoy en silencio y dedica tiempo a tu familia o a ordenar tu espacio.",
-      "luckyNumbers": "01 · 11 · 28",
-      "recommendedCandle": "blanca"
     }
   ],
   "wallpapers": [
